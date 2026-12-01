@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "notebooks": [
+    {
+      "notebook": "01_methods_and_results.ipynb",
+      "executed_code_cells": 8,
+      "errors": 0,
+      "seconds": 2.5
+    },
+    {
+      "notebook": "02_rolling_sharpe_and_drawdowns.ipynb",
+      "executed_code_cells": 4,
+      "errors": 0,
+      "seconds": 5.8
+    },
+    {
+      "notebook": "03_parameter_sensitivity.ipynb",
+      "executed_code_cells": 4,
+      "errors": 0,
+      "seconds": 14.5
+    },
+    {
+      "notebook": "04_frozen_raw_data_replay.ipynb",
+      "executed_code_cells": 3,
+      "errors": 0,
+      "seconds": 25.6
+    }
+  ],
+  "raw_replay_families": 14,
+  "max_equity_difference_dollars": 1.8742866814136505e-08,
+  "pdf_metric_reconciliation": {
+    "passed": true,
+    "sharpe_rows": 72,
+    "annual_average_rows": 72,
+    "drawdown_series": 19
+  },
+  "saved_psa_datasets": 14,
+  "canonical_parameter_centers_matched": 39,
+  "rolling_pdf_pages": 19,
+  "psa_pdf_pages": 14,
+  "visual_review": "All plot PNGs reviewed in contact sheets; portfolio rolling chart and Nasdaq MSA/gold TCVD/Donchian PSA inspected at full size. PSA footnote overlap corrected before final execution.",
+  "github_published": false,
+  "collaborator_invited": false
+}

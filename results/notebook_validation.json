@@ -1,0 +1,26 @@
+[
+  {
+    "notebook": "01_methods_and_results.ipynb",
+    "executed_code_cells": 8,
+    "errors": 0,
+    "seconds": 2.5
+  },
+  {
+    "notebook": "02_rolling_sharpe_and_drawdowns.ipynb",
+    "executed_code_cells": 4,
+    "errors": 0,
+    "seconds": 5.8
+  },
+  {
+    "notebook": "03_parameter_sensitivity.ipynb",
+    "executed_code_cells": 4,
+    "errors": 0,
+    "seconds": 14.5
+  },
+  {
+    "notebook": "04_frozen_raw_data_replay.ipynb",
+    "executed_code_cells": 3,
+    "errors": 0,
+    "seconds": 25.6
+  }
+]
