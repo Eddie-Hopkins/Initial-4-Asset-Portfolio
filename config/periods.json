@@ -1,0 +1,11 @@
+{
+  "start": "1985-02-01",
+  "training_end": "2014-12-31",
+  "later_start": "2015-01-01",
+  "end": "2026-11-13",
+  "frequency": "W-FRI",
+  "initial_capital": 100000,
+  "rolling_weeks": 156,
+  "annualization": 52,
+  "dividends": false
+}

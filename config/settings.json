@@ -1,0 +1,615 @@
+{
+  "updated": "2026-11-27",
+  "status": "Current effective canonical settings; overrides older research snapshots and dated adoption records",
+  "assets": {
+    "SPX": {
+      "DC": {
+        "params": [
+          7,
+          8,
+          36,
+          37
+        ],
+        "mode": "resting",
+        "origin": "Frozen IS robust 2+; user adopted 2026-11-25 after later review",
+        "source_record": "output/Canonical selections/SPX_established_DC_2026-11-25.json"
+      },
+      "Ribbon": {
+        "params": [
+          1,
+          5,
+          15,
+          0
+        ],
+        "ma_type": "SMA",
+        "origin": "Frozen pre-2015 settings; adopted after later review",
+        "source_model": "SMA SIM off | Lower DD 2+"
+      },
+      "Cross": {
+        "params": [
+          1,
+          20,
+          27,
+          0
+        ],
+        "ma_type": "EMA",
+        "origin": "Frozen pre-2015 settings; adopted after later review",
+        "source_model": "EMA SIM off | Lower DD 2+"
+      },
+      "Price": {
+        "params": [
+          {
+            "type": "SMA",
+            "length": 17,
+            "ATR_length": 58,
+            "ATR_multiplier": 0.5
+          },
+          {
+            "type": "SMA",
+            "length": 21,
+            "ATR_length": 3,
+            "ATR_multiplier": 0.75
+          },
+          {
+            "type": "SMA",
+            "length": 46,
+            "ATR_length": 29,
+            "ATR_multiplier": 5
+          }
+        ],
+        "origin": "Frozen IS lower-DD three sleeves; user adopted 2026-11-25 after later review",
+        "source_record": "output/Canonical selections/SPX_established_price_cross_2026-11-25.json"
+      },
+      "Volume": {
+        "params": [
+          [
+            29,
+            2,
+            55,
+            4,
+            8
+          ],
+          [
+            4,
+            12,
+            50,
+            12,
+            2
+          ],
+          [
+            2,
+            12,
+            60,
+            4,
+            16
+          ]
+        ],
+        "origin": "Frozen training settings through 2014-12-31; adopted after later review"
+      },
+      "MSA": {
+        "params": [
+          [
+            0,
+            18,
+            1,
+            19,
+            11,
+            1
+          ],
+          [
+            0,
+            20,
+            0,
+            21,
+            9,
+            2
+          ],
+          [
+            0,
+            75,
+            1,
+            75,
+            4,
+            20
+          ]
+        ],
+        "origin": "Frozen pre-2015 portfolio; adopted after later review",
+        "source_model": "IML three sleeves | DD preference"
+      },
+      "TCVD": {
+        "params": [
+          [
+            2,
+            32,
+            20,
+            40,
+            51
+          ],
+          [
+            12,
+            85,
+            35,
+            40,
+            12
+          ],
+          [
+            4,
+            75,
+            35,
+            65,
+            65
+          ]
+        ],
+        "origin": "Frozen pre-2015 portfolio; adopted after later review",
+        "source_model": "Three-sleeve TCVD"
+      }
+    },
+    "XAUUSD": {
+      "DC": {
+        "params": [
+          4,
+          6,
+          15,
+          36
+        ],
+        "mode": "resting",
+        "origin": "Frozen IS minimum-tested-DD 2+ fallback; adopted 2026-11-25 after later review",
+        "source_record": "output/Canonical selections/Gold_established_DC_2026-11-25.json"
+      },
+      "Ribbon": {
+        "params": [
+          6,
+          12,
+          15,
+          0
+        ],
+        "ma_type": "SMA",
+        "origin": "Frozen pre-2015 settings; adopted after later review",
+        "source_model": "SMA SIM off | Lower DD 2+"
+      },
+      "Cross": {
+        "params": [
+          1,
+          7,
+          43,
+          101
+        ],
+        "ma_type": "SMA",
+        "origin": "Frozen pre-2015 settings; adopted after later review",
+        "source_model": "SMA SIL ratio | Lower DD 2+"
+      },
+      "Price": {
+        "params": [
+          {
+            "type": "EMA",
+            "length": 14,
+            "ATR_length": 7,
+            "ATR_multiplier": 1.25
+          },
+          {
+            "type": "EMA",
+            "length": 33,
+            "ATR_length": 59,
+            "ATR_multiplier": 4
+          },
+          {
+            "type": "EMA",
+            "length": 51,
+            "ATR_length": 41,
+            "ATR_multiplier": 0.25
+          }
+        ],
+        "origin": "Frozen IS EMA trio below30% DD; adopted 2026-11-25 after later review",
+        "source_record": "output/Canonical selections/Gold_established_price_cross_2026-11-25.json"
+      },
+      "Volume": {
+        "params": [
+          [
+            15,
+            75,
+            56,
+            2,
+            16
+          ],
+          [
+            20,
+            8,
+            50,
+            1,
+            1
+          ],
+          [
+            6,
+            102,
+            55,
+            4,
+            10
+          ]
+        ],
+        "origin": "Frozen training settings through 2018-12-31; adopted after later review"
+      },
+      "MSA": {
+        "params": [
+          [
+            0,
+            25,
+            0,
+            20,
+            60,
+            2
+          ],
+          [
+            0,
+            39,
+            0,
+            76,
+            56,
+            20
+          ],
+          [
+            0,
+            74,
+            0,
+            84,
+            44,
+            14
+          ]
+        ],
+        "origin": "Frozen pre-2015 portfolio; adopted after later review",
+        "source_model": "IML three sleeves | DD preference"
+      },
+      "TCVD": {
+        "params": [
+          [
+            2,
+            65,
+            12,
+            33,
+            32
+          ],
+          [
+            12,
+            52,
+            3,
+            25,
+            12
+          ],
+          [
+            35,
+            85,
+            4,
+            25,
+            4
+          ]
+        ],
+        "origin": "Frozen pre-2015 portfolio; adopted after later review",
+        "source_model": "Three-sleeve TCVD"
+      }
+    },
+    "NDX": {
+      "DC": {
+        "params": [
+          5,
+          8,
+          16,
+          30
+        ],
+        "mode": "resting",
+        "origin": "Frozen IS DD<30; user adopted 2026-11-25 after later review",
+        "source_record": "output/Canonical selections/NDX_established_DC_2026-11-25.json"
+      },
+      "Ribbon": {
+        "params": [
+          1,
+          17,
+          22,
+          0
+        ],
+        "ma_type": "EES",
+        "origin": "Frozen pre-2015 settings; adopted after later review",
+        "source_model": "Mixed EES SIM Off | Lower DD 2+"
+      },
+      "Cross": {
+        "params": [
+          1,
+          7,
+          15,
+          0
+        ],
+        "ma_type": "EMA",
+        "origin": "Frozen pre-2015 settings; adopted after later review",
+        "source_model": "EMA SIM off | Lower DD 2+"
+      },
+      "Price": {
+        "params": [
+          {
+            "type": "SMA",
+            "length": 10,
+            "ATR_length": 9,
+            "ATR_multiplier": 1
+          },
+          {
+            "type": "SMA",
+            "length": 13,
+            "ATR_length": 9,
+            "ATR_multiplier": 1.25
+          },
+          {
+            "type": "SMA",
+            "length": 36,
+            "ATR_length": 2,
+            "ATR_multiplier": 0.25
+          },
+          {
+            "type": "SMA",
+            "length": 68,
+            "ATR_length": 55,
+            "ATR_multiplier": 4.25
+          }
+        ],
+        "origin": "Frozen IS four-SMA ATR sleeves DD<30; user adopted 2026-11-25 after later review",
+        "source_record": "output/Canonical selections/NDX_established_price_cross_2026-11-25.json"
+      },
+      "Volume": {
+        "params": [
+          [
+            173,
+            7,
+            60,
+            2,
+            11
+          ],
+          [
+            2,
+            2,
+            60,
+            16,
+            2
+          ],
+          [
+            2,
+            4,
+            45,
+            16,
+            8
+          ]
+        ],
+        "origin": "Frozen training settings through 2014-12-31; adopted after later review"
+      },
+      "MSA": {
+        "params": [
+          [
+            1,
+            10,
+            0,
+            20,
+            7,
+            4
+          ],
+          [
+            0,
+            25,
+            0,
+            35,
+            6,
+            4
+          ],
+          [
+            0,
+            32,
+            1,
+            83,
+            11,
+            4
+          ]
+        ],
+        "origin": "Frozen pre-2015 portfolio; adopted after later review",
+        "source_model": "SIM three sleeves"
+      },
+      "TCVD": {
+        "params": [
+          [
+            28,
+            85,
+            5,
+            75,
+            12
+          ],
+          [
+            12,
+            25,
+            28,
+            40,
+            4
+          ],
+          [
+            35,
+            40,
+            35,
+            85,
+            32
+          ]
+        ],
+        "origin": "Frozen pre-2015 portfolio; adopted after later review",
+        "source_model": "Three-sleeve TCVD"
+      },
+      "ER": {
+        "params": [
+          {
+            "direction_weeks": 10,
+            "er_weeks": 3,
+            "entry_threshold": 0.45,
+            "exit_threshold": 0.35
+          },
+          {
+            "direction_weeks": 48,
+            "er_weeks": 11,
+            "entry_threshold": 0.4,
+            "exit_threshold": 0.3
+          },
+          {
+            "direction_weeks": 72,
+            "er_weeks": 38,
+            "entry_threshold": 0.55,
+            "exit_threshold": 0.45
+          }
+        ],
+        "mode": "Independent",
+        "exit_buffer": 0.1,
+        "sleeve_weights": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "origin": "User adopted ER A on 2026-11-27 after full-history and later portfolio review",
+        "source_model_id": "NDX_55c349303ce5",
+        "source_record": "output/Canonical selections/NDX_established_ER_2026-11-27.json"
+      }
+    },
+    "XOM": {
+      "DC": {
+        "params": [
+          14,
+          18,
+          39,
+          75
+        ],
+        "mode": "close",
+        "origin": "Frozen pre-2015 lengths; variant adopted after later review"
+      },
+      "Ribbon": {
+        "params": [
+          1,
+          11,
+          34,
+          0
+        ],
+        "ma_type": "SMA",
+        "origin": "Frozen pre-2015 settings; adopted after later review",
+        "source_model": "SMA SIM off | Robust 2+"
+      },
+      "Cross": {
+        "params": [
+          9,
+          35,
+          41,
+          0
+        ],
+        "ma_type": "SMA",
+        "origin": "Frozen pre-2015 settings; adopted after later review",
+        "source_model": "SMA IML off | Lower DD 2+"
+      },
+      "Price": {
+        "params": [
+          {
+            "type": "SMA",
+            "length": 10,
+            "ATR_length": 14,
+            "ATR_multiplier": 0
+          },
+          {
+            "type": "SMA",
+            "length": 40,
+            "ATR_length": 14,
+            "ATR_multiplier": 0
+          },
+          {
+            "type": "SMA",
+            "length": 73,
+            "ATR_length": 14,
+            "ATR_multiplier": 0
+          }
+        ],
+        "origin": "Frozen pre-2015 sleeve settings; adopted after later review"
+      },
+      "Volume": {
+        "params": [
+          [
+            7,
+            4,
+            55,
+            16,
+            16
+          ],
+          [
+            160,
+            10,
+            44,
+            6,
+            5
+          ],
+          [
+            160,
+            2,
+            68,
+            4,
+            14
+          ]
+        ],
+        "origin": "Frozen training settings through 2014-12-31; adopted after later review"
+      },
+      "MSA": {
+        "params": [
+          [
+            1,
+            8,
+            0,
+            3,
+            19,
+            10
+          ],
+          [
+            0,
+            31,
+            1,
+            83,
+            6,
+            19
+          ],
+          [
+            1,
+            75,
+            1,
+            83,
+            6,
+            19
+          ]
+        ],
+        "origin": "Frozen pre-2015 portfolio; adopted after later review",
+        "source_model": "IML three sleeves"
+      },
+      "TCVD": {
+        "params": [
+          [
+            20,
+            32,
+            28,
+            52,
+            33
+          ],
+          [
+            20,
+            32,
+            8,
+            52,
+            20
+          ],
+          [
+            4,
+            25,
+            1,
+            75,
+            85
+          ]
+        ],
+        "origin": "Frozen pre-2015 portfolio; adopted after later review",
+        "source_model": "Three-sleeve TCVD"
+      }
+    }
+  },
+  "latest_adoptions": [
+    "output/Canonical selections/NDX_established_DC_2026-11-25.json",
+    "output/Canonical selections/NDX_established_price_cross_2026-11-25.json"
+  ],
+  "current_selected_portfolio_manifest": "output/Canonical selections/current_selected_family_portfolios.json"
+}

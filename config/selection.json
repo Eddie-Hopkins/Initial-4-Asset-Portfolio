@@ -1,0 +1,90 @@
+{
+  "selected_by_user": "2026-11-27",
+  "families": {
+    "SPX": [
+      "DC",
+      "Price",
+      "MSA",
+      "TCVD"
+    ],
+    "XAUUSD": [
+      "Price",
+      "MSA",
+      "TCVD"
+    ],
+    "NDX": [
+      "Price",
+      "MSA",
+      "TCVD",
+      "ER"
+    ],
+    "XOM": [
+      "Cross",
+      "Volume",
+      "TCVD"
+    ]
+  },
+  "asset_weights": {
+    "SPX": 0.25,
+    "XAUUSD": 0.25,
+    "NDX": 0.25,
+    "XOM": 0.25
+  },
+  "total_entry_budget": 100000.0,
+  "ledger": 1000000.0,
+  "leverage": 1,
+  "common_training": [
+    "1985-02-01",
+    "2014-12-31"
+  ],
+  "common_later": [
+    "2015-01-01",
+    "2026-11-13"
+  ],
+  "original_windows": "SPX 1928-01-06; gold 1970-01-09; NDX 1985-02-01; XOM Volume-matched 1965-05-14. Train through 2014; later 2015 onward.",
+  "method": "Exact equal-weight aggregation of saved fixed-dollar net P&L, entry-cost exposure and realized streams. No new signals, optimization or parameter changes.",
+  "previous_portfolio": "Six families before Volume availability, seven afterwards; each asset remains 25%. NDX Volume joins 2002-02-15; gold 2009-07-31. Original saved inclusion transactions retained.",
+  "caveats": [
+    "User selected these subsets after reviewing later results; later is descriptive frozen replay, not untouched OOS.",
+    "Gold Volume in previous portfolio was trained through 2018; its 2015-2018 comparison is not OOS. Selected gold excludes Volume.",
+    "Annual invested return is net P&L divided by sum weekly deployed entry-cost capital / 52; not CAGR.",
+    "Invested DD uses fixed full-period average deployed entry-cost capital, not cash at peak/trough or account equity.",
+    "MTM is weekly-close, not intrawEEK. Realized DD uses net completed-leg P&L including entry and exit costs.",
+    "Buy-hold Sharpe uses weekly percentage price returns and DD uses running price peak; dividends excluded.",
+    "No leverage, financing or futures margin model is introduced.",
+    "Nasdaq ER A was shortlisted using full-history Sharpe and adopted after later-period comparisons; this adoption is not untouched validation."
+  ],
+  "status": "Current effective selected portfolios; supersedes the November 26 selection for Nasdaq only",
+  "family_weights_within_asset": {
+    "SPX": {
+      "DC": 0.25,
+      "Price": 0.25,
+      "MSA": 0.25,
+      "TCVD": 0.25
+    },
+    "XAUUSD": {
+      "Price": 0.3333333333333333,
+      "MSA": 0.3333333333333333,
+      "TCVD": 0.3333333333333333
+    },
+    "NDX": {
+      "Price": 0.25,
+      "MSA": 0.25,
+      "TCVD": 0.25,
+      "ER": 0.25
+    },
+    "XOM": {
+      "Cross": 0.3333333333333333,
+      "Volume": 0.3333333333333333,
+      "TCVD": 0.3333333333333333
+    }
+  },
+  "previous_selection_record": "output/Canonical selections/selected_family_portfolios_2026-11-26.json",
+  "source_canonical_registry": "output/Canonical selections/current_canonical_settings.json",
+  "adoption_record": "output/Canonical selections/NDX_established_ER_2026-11-27.json",
+  "NDX_saved_metrics": "output/Canonical selections/NDX_selected_four_strategy_metrics.csv",
+  "comparison_status": "Nasdaq four-strategy IS/OOS/full metrics are saved. Earlier all-asset PDFs remain historical snapshots using the previous three-strategy Nasdaq selection.",
+  "previous_comparison_package": "output/Selected family equal weight comparison",
+  "package": "output/Canonical selections",
+  "change": "Add ER A to Nasdaq Price/MA + MSA + TCVD. Equal quarters within Nasdaq. Other asset families, asset weights, strategy parameters, costs and dates retained."
+}

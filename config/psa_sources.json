@@ -1,0 +1,583 @@
+[
+  {
+    "asset": "SPX",
+    "family": "DC",
+    "file": "data/psa/SPX_DC_evaluations.csv.gz",
+    "parameter_columns": [
+      "L1",
+      "L2",
+      "L3",
+      "L4"
+    ],
+    "canonical_parameters": [
+      [
+        7,
+        8,
+        36,
+        37
+      ]
+    ],
+    "training_start": "1928-01-01",
+    "training_end": "2014-12-31",
+    "source": "output/Lower drawdown Donchian and Price MA research/searches/SPX_DC_resting/all_training_candidates.csv.gz",
+    "source_sha256": "9d03a79b4267ea09951487926fae54e5984ee63aa945c2852c11c7f210097231",
+    "rows": 263301
+  },
+  {
+    "asset": "SPX",
+    "family": "MSA",
+    "file": "data/psa/SPX_MSA_evaluations.csv.gz",
+    "parameter_columns": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+    ],
+    "canonical_parameters": [
+      [
+        0,
+        18,
+        1,
+        19,
+        11,
+        1
+      ],
+      [
+        0,
+        20,
+        0,
+        21,
+        9,
+        2
+      ],
+      [
+        0,
+        75,
+        1,
+        75,
+        4,
+        20
+      ]
+    ],
+    "training_start": "1928-01-01",
+    "training_end": "2014-12-31",
+    "source": "output/Revised MSA momentum and TCVD sleeves/searches/SPX_MSA_IS/evaluations.csv.gz",
+    "source_sha256": "2fc652ba245cf436e9092b65cd295e23b98a65b67e1c18629032ae24310640a1",
+    "rows": 37344
+  },
+  {
+    "asset": "SPX",
+    "family": "TCVD",
+    "file": "data/psa/SPX_TCVD_evaluations.csv.gz",
+    "parameter_columns": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+    ],
+    "canonical_parameters": [
+      [
+        2,
+        32,
+        20,
+        40,
+        51
+      ],
+      [
+        12,
+        85,
+        35,
+        40,
+        12
+      ],
+      [
+        4,
+        75,
+        35,
+        65,
+        65
+      ]
+    ],
+    "training_start": "1928-01-01",
+    "training_end": "2014-12-31",
+    "source": "output/Weekly Sharpe ATR lookback research/searches/SPX_TCVD_IS/evaluations.csv.gz",
+    "source_sha256": "c296dde9dc761258b537dcf9c0645bb073b28ab85fde670ce816bb101456cc2d",
+    "rows": 64535
+  },
+  {
+    "asset": "XAUUSD",
+    "family": "MSA",
+    "file": "data/psa/XAUUSD_MSA_evaluations.csv.gz",
+    "parameter_columns": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+    ],
+    "canonical_parameters": [
+      [
+        0,
+        25,
+        0,
+        20,
+        60,
+        2
+      ],
+      [
+        0,
+        39,
+        0,
+        76,
+        56,
+        20
+      ],
+      [
+        0,
+        74,
+        0,
+        84,
+        44,
+        14
+      ]
+    ],
+    "training_start": "1970-01-01",
+    "training_end": "2014-12-31",
+    "source": "output/Revised MSA momentum and TCVD sleeves/searches/XAUUSD_MSA_IS/evaluations.csv.gz",
+    "source_sha256": "cab550f5aef13eb59199cbbe2b1ac19b86e8507472971c08ee21ace67da75511",
+    "rows": 32442
+  },
+  {
+    "asset": "XAUUSD",
+    "family": "TCVD",
+    "file": "data/psa/XAUUSD_TCVD_evaluations.csv.gz",
+    "parameter_columns": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+    ],
+    "canonical_parameters": [
+      [
+        2,
+        65,
+        12,
+        33,
+        32
+      ],
+      [
+        12,
+        52,
+        3,
+        25,
+        12
+      ],
+      [
+        35,
+        85,
+        4,
+        25,
+        4
+      ]
+    ],
+    "training_start": "1970-01-01",
+    "training_end": "2014-12-31",
+    "source": "output/Weekly Sharpe ATR lookback research/searches/XAUUSD_TCVD_IS/evaluations.csv.gz",
+    "source_sha256": "9ede6c1327a3ebe4b2d03a34feea1bb0a7fb5ee27e0119a7e1276484f9a23095",
+    "rows": 67912
+  },
+  {
+    "asset": "NDX",
+    "family": "MSA",
+    "file": "data/psa/NDX_MSA_evaluations.csv.gz",
+    "parameter_columns": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+    ],
+    "canonical_parameters": [
+      [
+        1,
+        10,
+        0,
+        20,
+        7,
+        4
+      ],
+      [
+        0,
+        25,
+        0,
+        35,
+        6,
+        4
+      ],
+      [
+        0,
+        32,
+        1,
+        83,
+        11,
+        4
+      ]
+    ],
+    "training_start": "1985-02-01",
+    "training_end": "2014-12-31",
+    "source": "output/Revised MSA momentum and TCVD sleeves/searches/NDX_MSA_IS/evaluations.csv.gz",
+    "source_sha256": "1aa0519b4eb2f4a0a3905987a9934c2309dc0f5b6046e9dfa95bd7b19fb8acfa",
+    "rows": 32758
+  },
+  {
+    "asset": "NDX",
+    "family": "TCVD",
+    "file": "data/psa/NDX_TCVD_evaluations.csv.gz",
+    "parameter_columns": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+    ],
+    "canonical_parameters": [
+      [
+        28,
+        85,
+        5,
+        75,
+        12
+      ],
+      [
+        12,
+        25,
+        28,
+        40,
+        4
+      ],
+      [
+        35,
+        40,
+        35,
+        85,
+        32
+      ]
+    ],
+    "training_start": "1985-02-01",
+    "training_end": "2014-12-31",
+    "source": "output/Weekly Sharpe ATR lookback research/searches/NDX_TCVD_IS/evaluations.csv.gz",
+    "source_sha256": "8ba010ee187d091fd637da19a6b5d3283e482a59892ead72e7e8157568a1b6a4",
+    "rows": 71907
+  },
+  {
+    "asset": "NDX",
+    "family": "ER",
+    "file": "data/psa/NDX_ER_evaluations.csv.gz",
+    "parameter_columns": [
+      "d",
+      "e",
+      "q",
+      "b"
+    ],
+    "canonical_parameters": [
+      [
+        10,
+        3,
+        9,
+        2
+      ],
+      [
+        48,
+        11,
+        8,
+        2
+      ],
+      [
+        72,
+        38,
+        11,
+        2
+      ]
+    ],
+    "training_start": "1985-02-01",
+    "training_end": "2014-12-31",
+    "source": "output/Directional efficiency ER exit research/searches/NDX_B2_all_single_grid.csv",
+    "source_sha256": "b74d427a3d0c3c24ea32cf3e99aebe2fed3805933b7d0b156633ebbcbc35de23",
+    "rows": 39375
+  },
+  {
+    "asset": "XOM",
+    "family": "Cross",
+    "file": "data/psa/XOM_Cross_evaluations.csv.gz",
+    "parameter_columns": [
+      "fast",
+      "middle",
+      "slow",
+      "ratio"
+    ],
+    "canonical_parameters": [
+      [
+        9,
+        35,
+        41,
+        0
+      ]
+    ],
+    "training_start": "1962-01-05",
+    "training_end": "2014-12-31",
+    "source": "output/Recent band Ribbon and Three MA research/searches/XOM_Cross_SMA/evaluations.csv.gz",
+    "source_sha256": "2e3377174a87a80456dbdcd0b5ccbcdd6041620b64453d86f5a1317a6e08f5bf",
+    "rows": 29778
+  },
+  {
+    "asset": "XOM",
+    "family": "Volume",
+    "file": "data/psa/XOM_Volume_evaluations.csv.gz",
+    "parameter_columns": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+    ],
+    "canonical_parameters": [
+      [
+        7,
+        4,
+        55,
+        16,
+        16
+      ],
+      [
+        160,
+        10,
+        44,
+        6,
+        5
+      ],
+      [
+        160,
+        2,
+        68,
+        4,
+        14
+      ]
+    ],
+    "training_start": "1965-05-14",
+    "training_end": "2014-12-31",
+    "source": "output/Weekly Sharpe ATR lookback research/searches/XOM_VolumeSigma_IS/evaluations.csv.gz",
+    "source_sha256": "c5abf9f0349f31b5ef1852adb9b4991dbdf50221f79aa5f7c1a4d1678f73145b",
+    "rows": 144514
+  },
+  {
+    "asset": "XOM",
+    "family": "TCVD",
+    "file": "data/psa/XOM_TCVD_evaluations.csv.gz",
+    "parameter_columns": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+    ],
+    "canonical_parameters": [
+      [
+        20,
+        32,
+        28,
+        52,
+        33
+      ],
+      [
+        20,
+        32,
+        8,
+        52,
+        20
+      ],
+      [
+        4,
+        25,
+        1,
+        75,
+        85
+      ]
+    ],
+    "training_start": "1962-01-05",
+    "training_end": "2014-12-31",
+    "source": "output/Weekly Sharpe ATR lookback research/searches/XOM_TCVD_IS/evaluations.csv.gz",
+    "source_sha256": "7e41053a97a06e044c0f474f549243164a1684501605d027ba1204ea3fc1fe6b",
+    "rows": 77866
+  },
+  {
+    "asset": "SPX",
+    "family": "Price",
+    "ma_type": "SMA",
+    "file": "data/psa/SPX_Price_evaluations.csv.gz",
+    "parameter_columns": [
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+    ],
+    "canonical_parameters": [
+      [
+        17,
+        58,
+        2,
+        0
+      ],
+      [
+        21,
+        3,
+        3,
+        0
+      ],
+      [
+        46,
+        29,
+        20,
+        0
+      ]
+    ],
+    "training_start": "1928-01-01",
+    "training_end": "2014-12-31",
+    "sources": [
+      {
+        "path": "output\\Weekly Sharpe ATR lookback research\\searches\\SPX_SMA_ATR_Intermediate_IS\\evaluations.csv.gz",
+        "sha256": "3829ce591243ea4d39df91ac90c40990a202e64c72384fdcb563f375a53c5850"
+      },
+      {
+        "path": "output\\Weekly Sharpe ATR lookback research\\searches\\SPX_SMA_ATR_Long_IS\\evaluations.csv.gz",
+        "sha256": "3c32aa959f4258811f3a1d382d1101f9660e499fb740203dd70db6f9541fb872"
+      },
+      {
+        "path": "output\\Weekly Sharpe ATR lookback research\\searches\\SPX_SMA_ATR_Medium_IS\\evaluations.csv.gz",
+        "sha256": "c90a4ef1b1615bdca6e346e999bd3593b01da12b7ebd4feb88f0e6fa82b4c4c7"
+      },
+      {
+        "path": "output\\Weekly Sharpe ATR lookback research\\searches\\SPX_SMA_ATR_Short_IS\\evaluations.csv.gz",
+        "sha256": "570d5326658a3588f84b73b1820262f9ebb8a9f4817d564a7d84de9be44bbe3e"
+      }
+    ],
+    "rows": 88500
+  },
+  {
+    "asset": "XAUUSD",
+    "family": "Price",
+    "ma_type": "EMA",
+    "file": "data/psa/XAUUSD_Price_evaluations.csv.gz",
+    "parameter_columns": [
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+    ],
+    "canonical_parameters": [
+      [
+        14,
+        7,
+        5,
+        0
+      ],
+      [
+        33,
+        59,
+        16,
+        0
+      ],
+      [
+        51,
+        41,
+        1,
+        0
+      ]
+    ],
+    "training_start": "1970-01-01",
+    "training_end": "2014-12-31",
+    "sources": [
+      {
+        "path": "output\\Weekly Sharpe ATR lookback research\\searches\\XAUUSD_EMA_ATR_Intermediate_IS\\evaluations.csv.gz",
+        "sha256": "63ed9738d16d06b22e6dd91942fa8695cdbb24140b590c26c820da6f230875ff"
+      },
+      {
+        "path": "output\\Weekly Sharpe ATR lookback research\\searches\\XAUUSD_EMA_ATR_Long_IS\\evaluations.csv.gz",
+        "sha256": "12fb03994e1e315049585da74b03165d6a5d5da8e3c947da0f09b38a09e1fc63"
+      },
+      {
+        "path": "output\\Weekly Sharpe ATR lookback research\\searches\\XAUUSD_EMA_ATR_Medium_IS\\evaluations.csv.gz",
+        "sha256": "c89c07149117c80b854d10fe75b4e57743ecf0d050c3986414e87ea5409da873"
+      },
+      {
+        "path": "output\\Weekly Sharpe ATR lookback research\\searches\\XAUUSD_EMA_ATR_Short_IS\\evaluations.csv.gz",
+        "sha256": "fc9573b36b859f5939f39a49ee10f40941ca3fd0bae1d82a4028a90d2eeaa63a"
+      }
+    ],
+    "rows": 88500
+  },
+  {
+    "asset": "NDX",
+    "family": "Price",
+    "ma_type": "SMA",
+    "file": "data/psa/NDX_Price_evaluations.csv.gz",
+    "parameter_columns": [
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+    ],
+    "canonical_parameters": [
+      [
+        10,
+        9,
+        4,
+        0
+      ],
+      [
+        13,
+        9,
+        5,
+        0
+      ],
+      [
+        36,
+        2,
+        1,
+        0
+      ],
+      [
+        68,
+        55,
+        17,
+        0
+      ]
+    ],
+    "training_start": "1985-02-01",
+    "training_end": "2014-12-31",
+    "sources": [
+      {
+        "path": "output\\Weekly Sharpe ATR lookback research\\searches\\NDX_SMA_ATR_Intermediate_IS\\evaluations.csv.gz",
+        "sha256": "3cf78375c0c029782f4cf694e24f8e802468a434966b09163eae63dadda5c371"
+      },
+      {
+        "path": "output\\Weekly Sharpe ATR lookback research\\searches\\NDX_SMA_ATR_Long_IS\\evaluations.csv.gz",
+        "sha256": "9e368ce432246c1a4906ebf0b9ab5960fa4ee0ce0d9378df80938a24cd62c9a0"
+      },
+      {
+        "path": "output\\Weekly Sharpe ATR lookback research\\searches\\NDX_SMA_ATR_Medium_IS\\evaluations.csv.gz",
+        "sha256": "db0027e92a9476b119ae09dabc409f13fbc347ed71b6dc2847ae8fc0a497c6bf"
+      },
+      {
+        "path": "output\\Weekly Sharpe ATR lookback research\\searches\\NDX_SMA_ATR_Short_IS\\evaluations.csv.gz",
+        "sha256": "d7a98892a60d0e3e9b189912230cd6adce1342151aee15961ca4f17d3bc56bb0"
+      }
+    ],
+    "rows": 88500
+  }
+]
