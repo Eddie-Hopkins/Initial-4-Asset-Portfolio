@@ -1,0 +1,73 @@
+label,period,arithmetic_mean_annual_return_pct,complete_years,valid_years
+S&P 500 / Donchian,IS,-0.36677735287521407,29,29
+S&P 500 / Donchian,OOS / later,3.029871775266864,11,11
+S&P 500 / Donchian,Full,0.5673011573638582,40,40
+S&P 500 / Price / MA,IS,6.747600526873204,29,29
+S&P 500 / Price / MA,OOS / later,4.375494836219903,11,11
+S&P 500 / Price / MA,Full,6.095271461943547,40,40
+S&P 500 / MSA,IS,5.1514811113946735,29,29
+S&P 500 / MSA,OOS / later,3.9826493136394276,11,11
+S&P 500 / MSA,Full,4.830052367011982,40,40
+S&P 500 / TCVD,IS,6.220515895788304,29,27
+S&P 500 / TCVD,OOS / later,4.992238404672009,11,11
+S&P 500 / TCVD,Full,5.864961885202009,40,38
+S&P 500 - combined strategies,IS,4.769290005623346,29,29
+S&P 500 - combined strategies,OOS / later,4.167900629773512,11,11
+S&P 500 - combined strategies,Full,4.603907927264642,40,40
+Gold / Price / MA,IS,-2.95541261136617,29,29
+Gold / Price / MA,OOS / later,12.042765740465923,11,11
+Gold / Price / MA,Full,1.1690864353876549,40,40
+Gold / MSA,IS,4.819020208768774,29,29
+Gold / MSA,OOS / later,16.344810917468273,11,11
+Gold / MSA,Full,7.988612653661136,40,40
+Gold / TCVD,IS,5.145522571313609,29,24
+Gold / TCVD,OOS / later,1.9640323481266435,11,10
+Gold / TCVD,Full,4.209790152729206,40,34
+Gold - combined strategies,IS,3.8402483761622217,29,29
+Gold - combined strategies,OOS / later,10.157494109283743,11,11
+Gold - combined strategies,Full,5.577490952770641,40,40
+Nasdaq-100 / Price / MA,IS,19.815588282561713,29,29
+Nasdaq-100 / Price / MA,OOS / later,12.022483604737072,11,11
+Nasdaq-100 / Price / MA,Full,17.67248449615994,40,40
+Nasdaq-100 / MSA,IS,28.343277355406748,29,29
+Nasdaq-100 / MSA,OOS / later,5.8718665505233965,11,11
+Nasdaq-100 / MSA,Full,22.163639384063828,40,40
+Nasdaq-100 / TCVD,IS,29.645494980555835,29,28
+Nasdaq-100 / TCVD,OOS / later,13.581561394254322,11,11
+Nasdaq-100 / TCVD,Full,25.11464191775285,40,39
+Nasdaq-100 / ER A,IS,27.02272376468355,29,29
+Nasdaq-100 / ER A,OOS / later,13.865957689367377,11,11
+Nasdaq-100 / ER A,Full,23.404613093971605,40,40
+Nasdaq-100 - combined strategies,IS,26.46279621477534,29,29
+Nasdaq-100 - combined strategies,OOS / later,11.310895266533457,11,11
+Nasdaq-100 - combined strategies,Full,22.29602345400882,40,40
+Exxon Mobil / MA crossover,IS,5.85324852322489,29,29
+Exxon Mobil / MA crossover,OOS / later,-13.233020816506215,11,10
+Exxon Mobil / MA crossover,Full,0.9593333079092221,40,39
+Exxon Mobil / Volume + RSI,IS,11.02160511191867,29,29
+Exxon Mobil / Volume + RSI,OOS / later,6.056145991565558,11,11
+Exxon Mobil / Volume + RSI,Full,9.656103853821566,40,40
+Exxon Mobil / TCVD,IS,11.737263325415919,29,29
+Exxon Mobil / TCVD,OOS / later,3.271592019971289,11,8
+Exxon Mobil / TCVD,Full,9.906847908022483,40,37
+Exxon Mobil - combined strategies,IS,8.979691290009159,29,29
+Exxon Mobil - combined strategies,OOS / later,0.572278902013031,11,11
+Exxon Mobil - combined strategies,Full,6.667652883310225,40,40
+Four assets - combined strategies,IS,13.859536739564783,29,29
+Four assets - combined strategies,OOS / later,11.98962651897865,11,11
+Four assets - combined strategies,Full,13.345311428903596,40,40
+S&P 500 - asset returns,IS,9.788428804972234,29,29
+S&P 500 - asset returns,OOS / later,12.642477946688889,11,11
+S&P 500 - asset returns,Full,10.573292318944315,40,40
+Gold - asset returns,IS,5.654928414068002,29,29
+Gold - asset returns,OOS / later,14.625389867769313,11,11
+Gold - asset returns,Full,8.121805313835864,40,40
+Nasdaq-100 - asset returns,IS,17.737927221467256,29,29
+Nasdaq-100 - asset returns,OOS / later,20.26257525259783,11,11
+Nasdaq-100 - asset returns,Full,18.432205430028166,40,40
+Exxon Mobil - asset returns,IS,10.438987407296203,29,29
+Exxon Mobil - asset returns,OOS / later,6.496148319444296,11,11
+Exxon Mobil - asset returns,Full,9.35470665813693,40,40
+Four assets - annual initial equal weights,IS,10.905067961950923,29,29
+Four assets - annual initial equal weights,OOS / later,13.506647846625082,11,11
+Four assets - annual initial equal weights,Full,11.620502430236318,40,40

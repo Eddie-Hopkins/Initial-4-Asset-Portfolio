@@ -1,0 +1,73 @@
+label,kind,period,sharpe,observations,start,end
+S&P 500 - asset returns,asset percentage returns,IS,0.5778279946051286,1560,1985-02-01,2014-12-31
+S&P 500 - asset returns,asset percentage returns,OOS / later,0.736605415437716,620,2015-01-01,2026-11-13
+S&P 500 - asset returns,asset percentage returns,Full,0.6229592456278066,2180,1985-02-01,2026-11-13
+Gold - asset returns,asset percentage returns,IS,0.36502379313427685,1560,1985-02-01,2014-12-31
+Gold - asset returns,asset percentage returns,OOS / later,0.7191961065384506,620,2015-01-01,2026-11-13
+Gold - asset returns,asset percentage returns,Full,0.46339661936749293,2180,1985-02-01,2026-11-13
+Nasdaq-100 - asset returns,asset percentage returns,IS,0.6046546183623761,1560,1985-02-01,2014-12-31
+Nasdaq-100 - asset returns,asset percentage returns,OOS / later,0.8822816057443081,620,2015-01-01,2026-11-13
+Nasdaq-100 - asset returns,asset percentage returns,Full,0.6700881714814414,2180,1985-02-01,2026-11-13
+Exxon Mobil - asset returns,asset percentage returns,IS,0.5493970096636951,1560,1985-02-01,2014-12-31
+Exxon Mobil - asset returns,asset percentage returns,OOS / later,0.3228198762324834,620,2015-01-01,2026-11-13
+Exxon Mobil - asset returns,asset percentage returns,Full,0.466337804493299,2180,1985-02-01,2026-11-13
+Four assets - equal weekly weights,asset percentage returns,IS,0.7665486547164035,1560,1985-02-01,2014-12-31
+Four assets - equal weekly weights,asset percentage returns,OOS / later,0.894327667787021,620,2015-01-01,2026-11-13
+Four assets - equal weekly weights,asset percentage returns,Full,0.8036994371780372,2180,1985-02-01,2026-11-13
+S&P 500 / Donchian,net dollar P&L,IS,0.4921418840988944,1561,1985-02-01,2014-12-31
+S&P 500 / Donchian,net dollar P&L,OOS / later,0.6639675608208871,620,2015-01-01,2026-11-13
+S&P 500 / Donchian,net dollar P&L,Full,0.5388399587189472,2181,1985-02-01,2026-11-13
+S&P 500 / Price / MA,net dollar P&L,IS,0.5913874711776189,1561,1985-02-01,2014-12-31
+S&P 500 / Price / MA,net dollar P&L,OOS / later,0.6869911603752639,620,2015-01-01,2026-11-13
+S&P 500 / Price / MA,net dollar P&L,Full,0.6174903370509763,2181,1985-02-01,2026-11-13
+S&P 500 / MSA,net dollar P&L,IS,0.6441793990618941,1561,1985-02-01,2014-12-31
+S&P 500 / MSA,net dollar P&L,OOS / later,0.5215467640969105,620,2015-01-01,2026-11-13
+S&P 500 / MSA,net dollar P&L,Full,0.6115813790621862,2181,1985-02-01,2026-11-13
+S&P 500 / TCVD,net dollar P&L,IS,0.7007611687654878,1561,1985-02-01,2014-12-31
+S&P 500 / TCVD,net dollar P&L,OOS / later,0.562313286319064,620,2015-01-01,2026-11-13
+S&P 500 / TCVD,net dollar P&L,Full,0.6538155980903312,2181,1985-02-01,2026-11-13
+S&P 500 - combined strategies,net dollar P&L,IS,0.6728579086015627,1561,1985-02-01,2014-12-31
+S&P 500 - combined strategies,net dollar P&L,OOS / later,0.6941437145117486,620,2015-01-01,2026-11-13
+S&P 500 - combined strategies,net dollar P&L,Full,0.6788515606248318,2181,1985-02-01,2026-11-13
+Gold / Price / MA,net dollar P&L,IS,0.3690668046607026,1561,1985-02-01,2014-12-31
+Gold / Price / MA,net dollar P&L,OOS / later,0.7733237054926999,620,2015-01-01,2026-11-13
+Gold / Price / MA,net dollar P&L,Full,0.4842492438403004,2181,1985-02-01,2026-11-13
+Gold / MSA,net dollar P&L,IS,0.4662177342109217,1561,1985-02-01,2014-12-31
+Gold / MSA,net dollar P&L,OOS / later,0.9040262939820422,620,2015-01-01,2026-11-13
+Gold / MSA,net dollar P&L,Full,0.5971620996270809,2181,1985-02-01,2026-11-13
+Gold / TCVD,net dollar P&L,IS,0.5829286919625202,1561,1985-02-01,2014-12-31
+Gold / TCVD,net dollar P&L,OOS / later,0.35984542712124534,620,2015-01-01,2026-11-13
+Gold / TCVD,net dollar P&L,Full,0.5229289288512744,2181,1985-02-01,2026-11-13
+Gold - combined strategies,net dollar P&L,IS,0.5201238781486387,1561,1985-02-01,2014-12-31
+Gold - combined strategies,net dollar P&L,OOS / later,0.7827201316465677,620,2015-01-01,2026-11-13
+Gold - combined strategies,net dollar P&L,Full,0.5962128964253519,2181,1985-02-01,2026-11-13
+Nasdaq-100 / Price / MA,net dollar P&L,IS,0.914276416003043,1561,1985-02-01,2014-12-31
+Nasdaq-100 / Price / MA,net dollar P&L,OOS / later,0.9046344422550334,620,2015-01-01,2026-11-13
+Nasdaq-100 / Price / MA,net dollar P&L,Full,0.9113855866677113,2181,1985-02-01,2026-11-13
+Nasdaq-100 / MSA,net dollar P&L,IS,1.0444116031962416,1561,1985-02-01,2014-12-31
+Nasdaq-100 / MSA,net dollar P&L,OOS / later,0.42247421603191637,620,2015-01-01,2026-11-13
+Nasdaq-100 / MSA,net dollar P&L,Full,0.871373301627061,2181,1985-02-01,2026-11-13
+Nasdaq-100 / TCVD,net dollar P&L,IS,1.1109985057765783,1561,1985-02-01,2014-12-31
+Nasdaq-100 / TCVD,net dollar P&L,OOS / later,0.8364557409315039,620,2015-01-01,2026-11-13
+Nasdaq-100 / TCVD,net dollar P&L,Full,1.0390491559070036,2181,1985-02-01,2026-11-13
+Nasdaq-100 / ER A,net dollar P&L,IS,1.0246614652233497,1561,1985-02-01,2014-12-31
+Nasdaq-100 / ER A,net dollar P&L,OOS / later,0.7164481227113945,620,2015-01-01,2026-11-13
+Nasdaq-100 / ER A,net dollar P&L,Full,0.9424056984684676,2181,1985-02-01,2026-11-13
+Nasdaq-100 - combined strategies,net dollar P&L,IS,1.1834246848911691,1561,1985-02-01,2014-12-31
+Nasdaq-100 - combined strategies,net dollar P&L,OOS / later,0.8146424087271691,620,2015-01-01,2026-11-13
+Nasdaq-100 - combined strategies,net dollar P&L,Full,1.0814650865201216,2181,1985-02-01,2026-11-13
+Exxon Mobil / MA crossover,net dollar P&L,IS,0.40794909111633637,1561,1985-02-01,2014-12-31
+Exxon Mobil / MA crossover,net dollar P&L,OOS / later,0.3560812706531111,620,2015-01-01,2026-11-13
+Exxon Mobil / MA crossover,net dollar P&L,Full,0.38287030799326505,2181,1985-02-01,2026-11-13
+Exxon Mobil / Volume + RSI,net dollar P&L,IS,0.4898968366511598,1561,1985-02-01,2014-12-31
+Exxon Mobil / Volume + RSI,net dollar P&L,OOS / later,0.33683199532574143,620,2015-01-01,2026-11-13
+Exxon Mobil / Volume + RSI,net dollar P&L,Full,0.43012864477585233,2181,1985-02-01,2026-11-13
+Exxon Mobil / TCVD,net dollar P&L,IS,0.6380200360438841,1561,1985-02-01,2014-12-31
+Exxon Mobil / TCVD,net dollar P&L,OOS / later,0.46017238051378334,620,2015-01-01,2026-11-13
+Exxon Mobil / TCVD,net dollar P&L,Full,0.5666712797787274,2181,1985-02-01,2026-11-13
+Exxon Mobil - combined strategies,net dollar P&L,IS,0.5229058599063892,1561,1985-02-01,2014-12-31
+Exxon Mobil - combined strategies,net dollar P&L,OOS / later,0.39662282541373833,620,2015-01-01,2026-11-13
+Exxon Mobil - combined strategies,net dollar P&L,Full,0.47030441206166806,2181,1985-02-01,2026-11-13
+Four assets - combined strategies,net dollar P&L,IS,1.0560157693958485,1561,1985-02-01,2014-12-31
+Four assets - combined strategies,net dollar P&L,OOS / later,0.9751075800742536,620,2015-01-01,2026-11-13
+Four assets - combined strategies,net dollar P&L,Full,1.031792417521855,2181,1985-02-01,2026-11-13

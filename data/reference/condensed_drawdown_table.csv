@@ -1,0 +1,28 @@
+label,denominator,period,pct,usd
+Strategy portfolio - mark-to-market,"initial $100,000",IS,11.042859641651972,11042.859641651972
+Strategy portfolio - mark-to-market,"initial $100,000",OOS / later,8.363494098252616,8363.494098252617
+Strategy portfolio - mark-to-market,"initial $100,000",Full,11.042859641651972,11042.859641651972
+Strategy portfolio - realized closed trades,"initial $100,000",IS,2.5273090273717536,2527.309027371753
+Strategy portfolio - realized closed trades,"initial $100,000",OOS / later,2.9704977811745485,2970.4977811745484
+Strategy portfolio - realized closed trades,"initial $100,000",Full,2.9704977811745485,2970.4977811745484
+Strategy portfolio - mark-to-market,own account peak,IS,8.087005197594006,
+Strategy portfolio - mark-to-market,own account peak,OOS / later,2.789478531560596,
+Strategy portfolio - mark-to-market,own account peak,Full,8.087005197594006,
+Strategy portfolio - realized closed trades,own account peak,IS,1.4387776739935747,
+Strategy portfolio - realized closed trades,own account peak,OOS / later,1.0054007515459,
+Strategy portfolio - realized closed trades,own account peak,Full,1.4387776739935747,
+S&P 500 - price peak to trough*,price or portfolio peak,IS,56.2440773466513,
+S&P 500 - price peak to trough*,price or portfolio peak,OOS / later,31.81032850515952,
+S&P 500 - price peak to trough*,price or portfolio peak,Full,56.2440773466513,
+Gold - price peak to trough*,price or portfolio peak,IS,49.50199203187251,
+Gold - price peak to trough*,price or portfolio peak,OOS / later,26.5769128030448,
+Gold - price peak to trough*,price or portfolio peak,Full,49.50199203187251,
+Nasdaq-100 - price peak to trough*,price or portfolio peak,IS,82.62003854766793,
+Nasdaq-100 - price peak to trough*,price or portfolio peak,OOS / later,35.48641450032596,
+Nasdaq-100 - price peak to trough*,price or portfolio peak,Full,82.62003854766793,
+Exxon Mobil - price peak to trough*,price or portfolio peak,IS,40.45262105263158,
+Exxon Mobil - price peak to trough*,price or portfolio peak,OOS / later,65.70647603027754,
+Exxon Mobil - price peak to trough*,price or portfolio peak,Full,68.58326109987479,
+Equal-initial four-asset buy-and-hold - MTM*,price or portfolio peak,IS,67.21753147644763,
+Equal-initial four-asset buy-and-hold - MTM*,price or portfolio peak,OOS / later,28.74888551040344,
+Equal-initial four-asset buy-and-hold - MTM*,price or portfolio peak,Full,67.21753147644763,

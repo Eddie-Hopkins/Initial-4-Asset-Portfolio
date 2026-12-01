@@ -1,0 +1,1009 @@
+label,asset,model,year,period,partial,net_profit,average_invested_entry_cost,return_pct,kind
+S&P 500 / Donchian,SPX,DC,1985,IS,True,9474.883050218807,64583.333333333336,14.670786658403314,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,1986,IS,False,1721.0541188564384,54807.692307692305,3.1401689186152564,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,1987,IS,False,18198.706931889523,60096.153846153844,30.282648334664167,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,1988,IS,False,-2534.1905334967887,28773.584905660377,-8.807350706579003,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,1989,IS,False,17546.855273726047,75000.0,23.395807031634728,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,1990,IS,False,-4973.943941441015,28846.153846153848,-17.243005663662185,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,1991,IS,False,2458.4054796232376,54326.92307692308,4.525206546563128,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,1992,IS,False,-473.11799884587526,44230.769230769234,-1.0696580843471961,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,1993,IS,False,-1275.1642862288281,63207.54716981132,-2.0174240946306834,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,1994,IS,False,-2141.009558895603,19230.76923076923,-11.133249706257136,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,1995,IS,False,24160.637318001944,86057.69230769231,28.074930514773207,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,1996,IS,False,9122.992836758727,62019.230769230766,14.709941938339654,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,1997,IS,False,18499.812592830975,73557.69230769231,25.15007202162642,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,1998,IS,False,22037.62188903382,57692.307692307695,38.19854460765862,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,1999,IS,False,-1814.4124615476467,49056.6037735849,-3.698610017770203,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2000,IS,False,-12867.24880582001,14423.076923076924,-89.2129250536854,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2001,IS,False,854.9313116357662,12500.0,6.8394504930861295,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2002,IS,False,-4653.799078204436,8653.846153846154,-53.777233792584596,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2003,IS,False,9459.051443697652,51923.07692307692,18.217432410084367,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2004,IS,False,4645.601136500714,49056.6037735849,9.469879239789918,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2005,IS,False,-6823.611170217628,49519.230769230766,-13.779719644711326,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2006,IS,False,4572.405363572994,56250.0,8.12872064635199,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2007,IS,False,-788.9336528612766,48076.92307692308,-1.6409819979514553,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2008,IS,False,-3341.0422571690287,5769.2307692307695,-57.91139912426316,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2009,IS,False,9007.03880995023,45673.07692307692,19.720674447048925,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2010,IS,False,3125.353233652888,45754.71698113208,6.830668923035177,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2011,IS,False,-2868.8484045444056,39423.07692307692,-7.277078879819956,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2012,IS,False,-1142.241127569694,51923.07692307692,-2.1998718012453367,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2013,IS,False,13376.45631735446,76442.30769230769,17.498760465469985,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2014,IS,False,3735.587648439454,75480.76923076923,4.949058795384754,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2015,OOS / later,False,-9205.791306060972,37980.769230769234,-24.238032805831416,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2016,OOS / later,False,8218.8646925746,48113.20754716981,17.0823462237825,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2017,OOS / later,False,14569.05549867195,83173.07692307692,17.51655227585992,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2018,OOS / later,False,-391.9890169980936,30288.46153846154,-1.2941859608825947,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2019,OOS / later,False,10271.910781814484,60576.92307692308,16.956805100138194,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2020,OOS / later,False,4581.7808192300145,47115.38461538462,9.724596024488193,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2021,OOS / later,False,13674.246296124067,75471.69811320755,18.11837634236439,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2022,OOS / later,False,-9431.898814235814,13461.538461538461,-70.06553404860891,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2023,OOS / later,False,9012.410657291766,49519.230769230766,18.199819579773663,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2024,OOS / later,False,15068.118689184543,80769.23076923077,18.655765996133244,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2025,OOS / later,False,7371.739311956335,58173.07692307692,12.672080800718328,net profit / average invested entry cost
+S&P 500 / Donchian,SPX,DC,2026,OOS / later,True,25.14891478046775,59239.13043478261,0.04245321394134005,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,1985,IS,True,4895.265194487758,9027.77777777778,54.224476000479775,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,1986,IS,False,-2996.196388483513,11538.46153846154,-25.967035366857107,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,1987,IS,False,5889.385635333718,11538.461538461539,51.04134217289222,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,1988,IS,False,954.3336099332664,42767.295597484284,2.2314565291086668,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,1989,IS,False,10142.933939680923,46794.8717948718,21.675310884797586,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,1990,IS,False,-4754.861731462181,24358.974358974356,-19.519958687055272,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,1991,IS,False,13939.294013238046,49358.97435897437,28.240647611235516,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,1992,IS,False,3561.101196295931,54487.179487179485,6.535668077907826,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,1993,IS,False,1407.3993556072237,38993.71069182389,3.6092983474443323,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,1994,IS,False,-6627.366041242378,25000.0,-26.50946416496951,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,1995,IS,False,16009.401397380163,47435.89743589745,33.74954889177439,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,1996,IS,False,10831.505560612306,46153.84615384617,23.46826204799332,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,1997,IS,False,16913.33462863532,45512.820512820515,37.1616929868607,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,1998,IS,False,19452.342910389183,48717.94871794871,39.928493342377806,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,1999,IS,False,2960.0828364007175,49056.603773584895,6.034015012663002,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2000,IS,False,-10575.095906004775,42948.71794871795,-24.622611363235,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2001,IS,False,-2315.0488648437895,11538.461538461539,-20.063756828646174,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2002,IS,False,-1751.951395749813,8333.333333333332,-21.023416748997757,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2003,IS,False,6961.036948446184,35897.43589743589,19.391460070671517,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2004,IS,False,1335.5808842943516,47169.81132075471,2.831431474704026,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2005,IS,False,-397.9958703813609,48076.92307692307,-0.8278314103932307,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2006,IS,False,3918.426228952827,40384.61538461538,9.702769709787953,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2007,IS,False,-1608.8229626310058,49358.97435897437,-3.259433534680998,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2008,IS,False,-1232.6787246710155,4487.179487179487,-27.471125864096916,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2009,IS,False,13614.238450104138,28846.15384615384,47.196026627027685,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2010,IS,False,9087.14281665883,49685.53459119499,18.289312757579157,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2011,IS,False,-8128.8790674621705,31410.256410256414,-25.879696622940784,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2012,IS,False,1559.5509590115398,46153.84615384614,3.3790270778583373,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2013,IS,False,16618.113959626528,58974.358974358984,28.178541061975412,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2014,IS,False,4404.852946596453,53846.15384615386,8.180441186536267,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2015,OOS / later,False,-9613.669720696518,42307.692307692305,-22.723219339828134,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2016,OOS / later,False,5164.861089834478,52830.188679245286,9.776344205758118,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2017,OOS / later,False,10447.660885888152,44871.79487179487,23.2833585456936,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2018,OOS / later,False,-3047.8115220293403,12179.48717948718,-25.024136707188266,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2019,OOS / later,False,10030.670400436735,53846.15384615384,18.628387886525367,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2020,OOS / later,False,2838.7681966933887,35256.410256410265,8.051778885166701,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2021,OOS / later,False,12622.190013238695,40251.57232704403,31.35825331413988,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2022,OOS / later,False,-10835.872184705688,19871.79487179487,-54.5289051875512,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2023,OOS / later,False,13923.263081657467,60897.43589743589,22.86346358672174,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2024,OOS / later,False,10456.772707688855,41666.66666666667,25.09625449845325,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2025,OOS / later,False,4510.445754184155,39743.58974358974,11.348863510527874,net profit / average invested entry cost
+S&P 500 / Price / MA,SPX,Price,2026,OOS / later,True,7760.720948963426,42753.62318840579,18.15219476198225,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,1985,IS,True,5395.899549328373,17361.111111111113,31.080381404131423,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,1986,IS,False,7998.551111613982,48076.923076923085,16.63698631215708,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,1987,IS,False,5163.49746326427,35256.41025641026,14.645556441258655,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,1988,IS,False,-139.72545061842538,22641.509433962274,-0.6171207402313785,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,1989,IS,False,13587.96011802135,50000.00000000001,27.175920236042696,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,1990,IS,False,968.2494880510494,31410.256410256414,3.082590206856402,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,1991,IS,False,2617.5208921973826,35256.41025641026,7.424241076050758,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,1992,IS,False,1263.7089945152402,43589.74358974361,2.8990971050643735,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,1993,IS,False,3792.9981258616317,44025.15723270442,8.615524314457131,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,1994,IS,False,-3223.0444438888226,33333.33333333333,-9.669133331666469,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,1995,IS,False,15445.079217166756,52564.10256410257,29.383321437536754,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,1996,IS,False,12818.548824372236,43589.74358974359,29.40725906767748,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,1997,IS,False,14575.157506357878,44230.76923076924,32.952530014374325,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,1998,IS,False,15816.933944275137,44871.79487179488,35.249167075813155,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,1999,IS,False,4922.851239116862,43396.22641509435,11.34396155100842,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2000,IS,False,-1960.586574065499,40384.61538461538,-4.8547858024479025,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2001,IS,False,2665.508871773025,14743.589743589746,18.079103652025733,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2002,IS,False,-4181.29473673692,29487.179487179485,-14.180043020238251,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2003,IS,False,4365.453081970569,39102.564102564116,11.164109521105058,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2004,IS,False,6438.465201510815,45283.01886792455,14.218277320003043,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2005,IS,False,493.6057710873429,51282.051282051296,0.9625312536203183,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2006,IS,False,2557.009891208727,44230.76923076925,5.781065840993641,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2007,IS,False,-321.8357135253027,50641.02564102564,-0.6355236874676864,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2008,IS,False,-10136.482083014213,5769.2307692307695,-175.69902277224634,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2009,IS,False,15357.194423257606,35897.43589743589,42.780755893360485,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2010,IS,False,8089.09654218331,44025.15723270442,18.373805002959227,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2011,IS,False,-7084.781366874464,33333.33333333334,-21.254344100623385,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2012,IS,False,3140.676051731454,37179.48717948718,8.447335587415635,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2013,IS,False,16389.295671330998,61538.46153846154,26.63260546591287,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2014,IS,False,5806.851714059245,52564.10256410257,11.047181309673684,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2015,OOS / later,False,-6907.457102109678,40384.61538461538,-17.10417949093825,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2016,OOS / later,False,6252.52851916058,41509.43396226415,15.062909614341399,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2017,OOS / later,False,8559.329373854212,48076.92307692309,17.803405097616757,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2018,OOS / later,False,-1156.8949410594068,32692.307692307695,-3.53873746676995,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2019,OOS / later,False,5621.918328654254,46794.87179487179,12.013962455754298,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2020,OOS / later,False,1431.308259496931,39102.56410256411,3.6603948931396917,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2021,OOS / later,False,9923.933879457414,58490.56603773586,16.9667256648788,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2022,OOS / later,False,-3666.6872909218073,16666.666666666668,-22.000123745530843,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2023,OOS / later,False,9920.772086637793,45512.820512820515,21.797752753739374,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2024,OOS / later,False,5991.549821599154,53846.153846153844,11.127163954398428,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2025,OOS / later,False,-3455.807100171922,28846.15384615384,-11.980131280595998,net profit / average invested entry cost
+S&P 500 / MSA,SPX,MSA,2026,OOS / later,True,7647.7189557075035,44927.53623188405,17.02234219173606,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,1985,IS,True,9081.432602504967,40277.77777777778,22.547005082081295,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,1986,IS,False,9897.002483922639,41025.64102564103,24.12394355456143,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,1987,IS,False,4681.589915881981,62179.4871794872,7.529154916263802,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,1988,IS,False,3199.5428005600115,27672.95597484278,11.561984211114583,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,1989,IS,False,18041.284791695187,56410.25641025641,31.982277585277835,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,1990,IS,False,-7277.98793677357,26923.07692307692,-27.032526622301837,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,1991,IS,False,8372.10989676055,65384.61538461538,12.804403371516136,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,1992,IS,False,-1022.2522792305099,33974.358974358984,-3.008893501131311,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,1993,IS,False,1434.598553024698,44654.08805031447,3.212692534238408,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,1994,IS,False,-2026.467502557207,36538.46153846154,-5.5461215859460395,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,1995,IS,False,22238.51209080906,71794.87179487181,30.975070412198328,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,1996,IS,False,5101.163261300884,44871.79487179487,11.3683066966134,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,1997,IS,False,13470.023316649487,62179.487179487194,21.66313028244659,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,1998,IS,False,12309.62535253074,60256.410256410265,20.42873994675314,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,1999,IS,False,15028.005160618573,56603.77358490566,26.54947578375948,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2000,IS,False,-44.12693727365695,33974.35897435898,-0.12988306065453742,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2001,IS,False,0.0,0.0,,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2002,IS,False,0.0,0.0,,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2003,IS,False,7692.590224925196,28846.153846153855,26.667646113074003,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2004,IS,False,2061.2098331758752,41509.43396226416,4.96564187083279,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2005,IS,False,2096.0109609831125,49358.97435897437,4.2464637651086425,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2006,IS,False,6389.035280992277,56410.25641025642,11.326017089031762,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2007,IS,False,-1147.134711315157,59615.38461538463,-1.9242259673673594,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2008,IS,False,-1669.8418275390286,1282.0512820512822,-130.24766254804422,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2009,IS,False,8125.409409454092,22435.897435897437,36.21611051070967,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2010,IS,False,957.7126812133938,25786.163522012575,3.7140564954373083,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2011,IS,False,-1079.158025014447,30769.23076923077,-3.507263581296953,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2012,IS,False,593.1983123959508,53846.15384615386,1.1016540087353368,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2013,IS,False,17655.42025809153,51282.05128205129,34.42806950327848,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2014,IS,False,7521.404228000669,51923.076923076915,14.485667402075364,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2015,OOS / later,False,521.716822817456,21153.846153846152,2.4662977078643373,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2016,OOS / later,False,3319.277692753589,44654.08805031445,7.43331201616649,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2017,OOS / later,False,11088.060254801298,61538.461538461546,18.018097914052106,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2018,OOS / later,False,-4540.043992915424,25641.025641025644,-17.70617157237015,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2019,OOS / later,False,10629.628169235075,62179.48717948717,17.095072107223423,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2020,OOS / later,False,-6142.787186699454,50641.02564102563,-12.130060773735632,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2021,OOS / later,False,18961.55586439045,69811.32075471697,27.16114758953227,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2022,OOS / later,False,-5196.152263539145,11538.46153846154,-45.033319617339245,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2023,OOS / later,False,13375.812144693453,56410.25641025641,23.71166698377476,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2024,OOS / later,False,8872.554225292755,41666.66666666667,21.29413014070261,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2025,OOS / later,False,5171.0563920086715,41025.64102564103,12.604449955521135,net profit / average invested entry cost
+S&P 500 / TCVD,SPX,TCVD,2026,OOS / later,True,5834.2784886392765,67391.30434782612,8.657316467013116,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,1985,IS,True,7211.870099134976,32812.5,21.97903268307802,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,1986,IS,False,4155.102831477387,38862.17948717949,10.691893471512945,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,1987,IS,False,8483.294986592373,42267.62820512822,20.07043060335029,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,1988,IS,False,369.99010659451596,30463.836477987425,1.2145223628083206,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,1989,IS,False,14829.758530780877,57051.282051282054,25.993734053953,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,1990,IS,False,-4009.636030406429,27884.61538461539,-14.379384384905812,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,1991,IS,False,6846.832570454804,51081.73076923078,13.40368164380799,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,1992,IS,False,832.3599781836965,44070.51282051283,1.8887004595877328,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,1993,IS,False,1339.9579370661813,47720.12578616353,2.8079513936543368,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,1994,IS,False,-3504.4718866460025,28525.641025641035,-12.285339647568005,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,1995,IS,False,19463.40750583948,64463.14102564103,30.19307963615621,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,1996,IS,False,9468.552620761038,49158.65384615386,19.261212177196043,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,1997,IS,False,15864.582011118415,56370.19230769232,28.143565529318803,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,1998,IS,False,17404.13102405722,52884.615384615405,32.90962957276273,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,1999,IS,False,5274.131693647127,49528.30188679245,10.648723038601819,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2000,IS,False,-6361.7645557909855,32932.692307692305,-19.317474855540514,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2001,IS,False,301.3478296412504,9695.512820512822,3.108116457787442,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2002,IS,False,-2646.761302672792,11618.589743589746,-22.780400729211337,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2003,IS,False,7119.5329247599,38942.3076923077,18.282257387037763,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2004,IS,False,3620.214263870439,45754.71698113209,7.912220865366318,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2005,IS,False,-1157.9975771321333,49559.294871794875,-2.336590099047538,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2006,IS,False,4359.219191181706,49318.910256410265,8.838839237359494,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2007,IS,False,-966.6817600831855,51923.07692307693,-1.8617574638639127,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2008,IS,False,-4095.0112230983214,4326.923076923077,-94.6402593782723,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2009,IS,False,11525.970273191517,33213.14102564102,34.703041980562155,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2010,IS,False,5314.826318427105,41312.89308176101,12.864812706069035,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2011,IS,False,-4790.416715973872,33733.97435897436,-14.200570217423733,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2012,IS,False,1037.7960488923127,47275.64102564104,2.195202489860349,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2013,IS,False,16009.821551600879,62059.29487179488,25.797620782954027,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2014,IS,False,5367.174134273955,58453.52564102564,9.181951089203421,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2015,OOS / later,False,-6301.300326512428,35456.73076923077,-17.77180295477403,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2016,OOS / later,False,5738.882998580812,46776.72955974844,12.268670880999647,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2017,OOS / later,False,11166.026503303903,59415.064102564116,18.793258362944393,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2018,OOS / later,False,-2284.184868250566,25200.320512820515,-9.064110383391753,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2019,OOS / later,False,9138.531920035137,55849.358974358984,16.362823294410113,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2020,OOS / later,False,677.2675221802201,43028.84615384616,1.5739848560166005,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2021,OOS / later,False,13795.481513302657,61006.289308176114,22.61321196510435,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2022,OOS / later,False,-7282.652638350613,15384.615384615388,-47.33724214927898,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2023,OOS / later,False,11558.06449257012,53084.93589743589,21.77277658373964,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2024,OOS / later,False,10097.248860941327,54487.17948717949,18.53142143890408,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2025,OOS / later,False,3399.35858949431,41947.11538461538,8.103915032834573,net profit / average invested entry cost
+S&P 500 - combined strategies,SPX,Combined,2026,OOS / later,True,5316.966827022668,53577.898550724654,9.923806216454818,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,1985,IS,True,-3208.866970560164,33333.333333333336,-9.626600911680493,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,1986,IS,False,9873.421532089007,51282.051282051296,19.25317198757356,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,1987,IS,False,14720.240361981909,48076.92307692308,30.61809995292237,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,1988,IS,False,-14544.429148292402,15723.270440251574,-92.50256938313967,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,1989,IS,False,5466.9187755764,16666.666666666664,32.8015126534584,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,1990,IS,False,942.7232049056329,19871.794871794875,4.7440264504928615,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,1991,IS,False,-6513.293246858753,23076.923076923078,-28.22427073638793,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,1992,IS,False,-3035.167202816461,17948.71794871795,-16.91021727283457,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,1993,IS,False,12246.617277411278,35849.05660377359,34.161616615936715,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,1994,IS,False,-3276.116658028215,42307.692307692305,-7.743548464430328,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,1995,IS,False,-7874.175010283012,37820.51282051283,-20.81985256956186,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,1996,IS,False,-1019.3021276870277,24358.97435897436,-4.184503471557272,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,1997,IS,False,-1416.7221307710279,641.0256410256411,-221.0086524002803,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,1998,IS,False,-1265.3181724479655,8333.333333333332,-15.183818069375588,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,1999,IS,False,9366.948610994616,7547.169811320756,124.11206909567863,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2000,IS,False,-6701.109736851067,22435.897435897437,-29.867803398536182,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2001,IS,False,-4719.279825135716,33333.33333333334,-14.157839475407144,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2002,IS,False,9838.662126383395,48076.92307692308,20.46441722287746,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2003,IS,False,12209.90474213392,44871.79487179488,27.210644853898444,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2004,IS,False,1750.8934049753007,46540.88050314467,3.76205474852801,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2005,IS,False,7628.412627231795,41025.64102564104,18.594255778877496,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2006,IS,False,11324.977210963145,28205.12820512821,40.15219192977842,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2007,IS,False,11574.125792008359,53846.153846153866,21.49480504230123,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2008,IS,False,-2021.7428856664337,31410.25641025641,-6.436569187019667,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2009,IS,False,16846.977906187298,57692.30769230771,29.201428370724642,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2010,IS,False,16339.114758621901,47798.7421383648,34.1831479818537,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2011,IS,False,12282.696400617016,42307.69230769232,29.03182785600385,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2012,IS,False,1514.67897435138,36538.46153846153,4.145437192961673,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2013,IS,False,-3351.0344605830032,4487.179487179488,-74.68019655013548,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2014,IS,False,-5905.6953333274,21153.846153846152,-27.917832484820437,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2015,OOS / later,False,-5621.879810998682,13461.538461538461,-41.762535738847355,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2016,OOS / later,False,3312.51874177251,40251.57232704403,8.229538749091079,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2017,OOS / later,False,-1394.4015376092866,48717.94871794872,-2.8621926298295883,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2018,OOS / later,False,1996.9338129211683,30769.23076923077,6.490034891993797,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2019,OOS / later,False,11093.54779017903,49358.97435897437,22.475239678804265,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2020,OOS / later,False,11789.7656719503,43589.74358974359,27.04710948270951,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2021,OOS / later,False,-7120.55828301399,32075.47169811321,-22.199387588220084,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2022,OOS / later,False,1044.0316172370221,28846.15384615385,3.6193096064216763,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2023,OOS / later,False,5218.4056895824615,50000.00000000001,10.436811379164922,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2024,OOS / later,False,12776.933231229661,42307.69230769232,30.20002400108828,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2025,OOS / later,False,37831.8630469786,41666.66666666667,90.79647131274864,net profit / average invested entry cost
+Gold / Price / MA,XAUUSD,Price,2026,OOS / later,True,3482.934778953204,14492.753623188408,24.032249974777105,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,1985,IS,True,2276.252216955996,56250.00000000001,4.0466706079217705,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,1986,IS,False,15159.685169282951,67948.71794871797,22.31048006045415,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,1987,IS,False,9029.985197115457,42948.717948717946,21.02504016044793,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,1988,IS,False,-9153.641397904605,15723.270440251574,-58.21715929067328,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,1989,IS,False,3910.293922603829,26282.05128205129,14.878191510395052,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,1990,IS,False,-2439.0445814542472,45512.820512820515,-5.359027531082571,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,1991,IS,False,-7605.866591328988,42948.717948717946,-17.709181914139137,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,1992,IS,False,-4676.028612401802,59615.38461538462,-7.843660898222377,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,1993,IS,False,11765.957227294566,55345.911949685535,21.258945444770863,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,1994,IS,False,-709.505908524734,64743.589743589735,-1.0958705121768169,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,1995,IS,False,-1407.9687628224492,37179.48717948718,-3.7869504655224495,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,1996,IS,False,-2300.154957002611,45512.820512820515,-5.053861595667708,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,1997,IS,False,-3638.638124708552,7692.307692307692,-47.30229562121117,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,1998,IS,False,-2453.329745650408,41666.66666666667,-5.887991389560979,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,1999,IS,False,9980.179043010226,47798.74213836478,20.879585103139814,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2000,IS,False,-2179.814429789083,35256.410256410265,-6.182746382674488,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2001,IS,False,178.01354870421346,76923.07692307692,0.2314176133154775,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2002,IS,False,20313.313422441483,69230.76923076923,29.34145272130436,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2003,IS,False,10628.353470443399,59615.38461538462,17.828205821388927,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2004,IS,False,132.79806298098993,52201.25786163521,0.25439628932502895,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2005,IS,False,16170.79146029416,73717.94871794872,21.936030154833816,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2006,IS,False,24025.946506481385,50641.02564102563,47.44364120267211,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2007,IS,False,27966.964848401956,75000.0,37.28928646453594,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2008,IS,False,406.295406029094,32692.30769230769,1.2427859478536993,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2009,IS,False,9082.322448814753,60897.43589743589,14.914129494895807,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2010,IS,False,17150.477081916528,55345.91194968552,30.987793818462826,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2011,IS,False,11399.408604778582,66666.66666666666,17.099112907167875,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2012,IS,False,1914.1933511407115,44230.76923076925,4.32774148953552,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2013,IS,False,-1852.4499551143963,12820.512820512822,-14.44910964989229,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2014,IS,False,-5644.42292723502,53205.12820512821,-10.608794899381483,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2015,OOS / later,False,-9155.79105375288,50641.02564102563,-18.079789928929742,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2016,OOS / later,False,10409.025485700695,64779.8742138365,16.068301477926312,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2017,OOS / later,False,1694.8053179623093,57692.30769230768,2.9376625511346703,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2018,OOS / later,False,-3436.714809599798,46153.846153846156,-7.446215420799563,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2019,OOS / later,False,12012.243171089329,67307.69230769231,17.84676128276129,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2020,OOS / later,False,10238.415222510463,46794.87179487179,21.87935307824154,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2021,OOS / later,False,1824.130142324604,15723.270440251574,11.601467705184481,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2022,OOS / later,False,-1315.723477582913,32692.307692307702,-4.024565931430085,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2023,OOS / later,False,9109.662200554041,70512.82051282052,12.919157302603912,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2024,OOS / later,False,22196.088769389316,73076.92307692308,30.373595158111694,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2025,OOS / later,False,65652.17712471844,68589.74358974361,95.71719281734649,net profit / average invested entry cost
+Gold / MSA,XAUUSD,MSA,2026,OOS / later,True,3453.191802633228,16666.666666666668,20.719150815799367,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,1985,IS,True,-2417.969389179605,22222.222222222223,-10.880862251308223,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,1986,IS,False,-1300.8311903205467,55128.205128205125,-2.359647275465178,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,1987,IS,False,14339.590045598568,51923.07692307693,27.61698823596761,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,1988,IS,False,-1635.2441725324607,14465.408805031448,-11.304514062289618,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,1989,IS,False,0.0,0.0,,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,1990,IS,False,-688.8301262251334,23717.94871794871,-2.9042567484086717,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,1991,IS,False,-2281.536498432979,3205.1282051282055,-71.18393875110894,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,1992,IS,False,0.0,0.0,,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,1993,IS,False,654.7068317901576,7547.169811320755,8.674865521219587,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,1994,IS,False,856.3090833876049,41666.66666666667,2.0551418001302517,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,1995,IS,False,-1703.9455665957648,29487.179487179492,-5.7785980084552016,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,1996,IS,False,-2081.5203478770563,33974.358974358984,-6.126739137147561,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,1997,IS,False,0.0,0.0,,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,1998,IS,False,0.0,0.0,,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,1999,IS,False,53.734075905405916,5031.446540880504,1.0679647586199426,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2000,IS,False,187.8777667308459,12820.512820512822,1.4654465805005978,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2001,IS,False,527.0059735629475,21153.846153846152,2.4913009659339336,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2002,IS,False,17453.30086753564,48717.94871794872,35.825196517573154,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2003,IS,False,13156.313374268007,60256.410256410265,21.833881770061797,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2004,IS,False,6209.150782928336,47798.74213836479,12.990197032705334,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2005,IS,False,11933.749806386768,46153.84615384617,25.85645791383799,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2006,IS,False,11030.635794347152,69230.76923076923,15.933140591834775,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2007,IS,False,17226.85246080323,45512.820512820515,37.8505490688071,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2008,IS,False,12052.694171153475,56410.25641025642,21.36613966704479,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2009,IS,False,13253.690025157994,42948.71794871797,30.85933796902457,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2010,IS,False,15679.360651174327,56603.77358490565,27.70020381707465,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2011,IS,False,14705.135825982317,44230.769230769234,33.24639404135132,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2012,IS,False,-1000.1927092112601,25641.02564102564,-3.9007515659239145,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2013,IS,False,-32.41055147675797,0.0,,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2014,IS,False,-2557.1224035692867,3205.1282051282055,-79.78221899136173,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2015,OOS / later,False,0.0,0.0,,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2016,OOS / later,False,-5895.037726618815,44654.08805031448,-13.201563359611145,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2017,OOS / later,False,20.07647895650007,5128.205128205129,0.39149133965175126,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2018,OOS / later,False,-3960.5976701886393,27564.102564102566,-14.368679919754133,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2019,OOS / later,False,8819.362477088114,43589.743589743586,20.232655094496263,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2020,OOS / later,False,13673.970246311743,50641.02564102563,27.001764030691547,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2021,OOS / later,False,-7806.4130492778495,16352.201257861636,-47.73921826289146,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2022,OOS / later,False,-8882.465486559784,28205.128205128207,-31.492377634166505,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2023,OOS / later,False,-214.80548738269135,33974.35897435898,-0.6322576609754689,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2024,OOS / later,False,11522.085790121462,53205.12820512821,21.655968472999373,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2025,OOS / later,False,27043.94564615586,46794.87179487179,57.79254138082622,net profit / average invested entry cost
+Gold / TCVD,XAUUSD,TCVD,2026,OOS / later,True,-4191.548548936611,37681.159420289856,-11.123724995254852,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,1985,IS,True,-1116.8613809279245,37268.51851851852,-2.9967957550364184,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,1986,IS,False,7910.758503683803,58119.658119658125,13.611158013691249,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,1987,IS,False,12696.60520156531,47649.572649572656,26.645790288486833,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,1988,IS,False,-8444.438239576488,15303.983228511534,-55.17804164764362,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,1989,IS,False,3125.7375660600765,14316.239316239316,21.8335101629271,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,1990,IS,False,-728.3838342579163,29700.854700854703,-2.452400247717301,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,1991,IS,False,-5466.898778873573,23076.92307692308,-23.689894708452144,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,1992,IS,False,-2570.398605072754,25854.70085470086,-9.941707001438418,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,1993,IS,False,8222.427112165335,32914.046121593296,24.981514219763465,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,1994,IS,False,-1043.1044943884485,49572.64957264957,-2.104193549024974,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,1995,IS,False,-3662.029779900408,34829.05982905983,-10.514294091983993,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,1996,IS,False,-1800.3258108555651,34615.38461538462,-5.200941231360521,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,1997,IS,False,-1685.1200851598599,2777.7777777777783,-60.66432306575494,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,1998,IS,False,-1239.5493060327908,16666.66666666667,-7.437295836196743,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,1999,IS,False,6466.953909970085,20125.786163522014,32.13267724016386,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2000,IS,False,-2897.6821333031016,23504.2735042735,-12.32832034896229,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2001,IS,False,-1338.086767622852,43803.418803418805,-3.0547541816950963,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2002,IS,False,15868.42547212017,55341.88034188036,28.67344834344493,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2003,IS,False,11998.190528948442,54914.529914529914,21.848845009913894,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2004,IS,False,2697.6140836282098,48846.9601677149,5.5225833385865055,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2005,IS,False,11910.984631304244,53632.47863247863,22.20852911334815,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2006,IS,False,15460.519837263892,49358.974358974345,31.32261161835283,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2007,IS,False,18922.647700404515,58119.65811965812,32.5580850139313,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2008,IS,False,3479.082230505378,40170.94017094017,8.660694063172963,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2009,IS,False,13060.996793386681,53846.15384615386,24.256136902003828,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2010,IS,False,16389.65083057092,53249.47589098531,30.77898994559973,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2011,IS,False,12795.746943792632,51068.37606837608,25.05610698617134,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2012,IS,False,809.5598720936114,35470.08547008547,2.282373615300061,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2013,IS,False,-1745.2983223913857,5769.2307692307695,-30.25183758811735,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2014,IS,False,-4702.413554710569,25854.70085470085,-18.18784746780617,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2015,OOS / later,False,-4925.890288250521,21367.52136752137,-23.053166549012435,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2016,OOS / later,False,2608.835500284796,49895.17819706498,5.228632494268268,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2017,OOS / later,False,106.82675310317427,37179.48717948719,0.28732712903612384,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2018,OOS / later,False,-1800.1262222890896,34829.05982905983,-5.168460564609165,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2019,OOS / later,False,10641.717812785491,53418.80341880342,19.92129574553444,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2020,OOS / later,False,11900.717046924172,47008.54700854701,25.316070808911423,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2021,OOS / later,False,-4367.613729989078,21383.64779874214,-20.425017149066573,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2022,OOS / later,False,-3051.385782301891,29914.529914529918,-10.200346757980606,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2023,OOS / later,False,4704.42080091794,51495.7264957265,9.135555746180895,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2024,OOS / later,False,15498.369263580147,56196.581196581195,27.57884720667494,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2025,OOS / later,False,43509.32860595097,52350.427350427366,83.11169709218386,net profit / average invested entry cost
+Gold - combined strategies,XAUUSD,Combined,2026,OOS / later,True,914.8593442166083,22946.859903381643,3.986860721112377,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,1985,IS,True,7148.787585198414,19791.666666666668,36.120189904160405,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,1986,IS,False,4992.007434151368,24038.46153846154,20.76675092606969,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,1987,IS,False,17384.741835485795,50480.769230769234,34.43834573124805,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,1988,IS,False,-5467.10424534278,26886.79245283019,-20.333791228292444,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,1989,IS,False,19252.621294510434,56730.769230769234,33.93682397676415,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,1990,IS,False,2264.1140679087257,37500.0,6.037637514423269,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,1991,IS,False,33296.61464710964,53846.153846153844,61.836570058917914,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,1992,IS,False,8244.278585071908,41346.153846153844,19.93965053133671,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,1993,IS,False,1055.0754410275258,28773.584905660377,3.6668195655382867,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,1994,IS,False,1210.6167444945313,31730.76923076923,3.8152770129524622,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,1995,IS,False,12488.445723918034,42307.692307692305,29.51814443835172,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,1996,IS,False,26295.33424785873,52403.846153846156,50.178252509675374,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,1997,IS,False,5387.882562615443,21153.846153846152,25.46999029600028,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,1998,IS,False,34820.155978318304,34615.38461538462,100.59156171514176,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,1999,IS,False,38251.72229296714,29245.283018867925,130.79621171143603,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2000,IS,False,-6153.603502974147,19230.76923076923,-31.998738215465565,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2001,IS,False,-3206.4892755085602,16346.153846153846,-19.616169685464133,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2002,IS,False,772.1333213984035,12500.0,6.177066571187228,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2003,IS,False,9744.854675110895,42307.692307692305,23.033292868443937,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2004,IS,False,4851.26813128707,53773.58490566038,9.02165652484964,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2005,IS,False,-2249.0884949259926,42788.46153846154,-5.256296707242769,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2006,IS,False,2465.290459371172,44230.769230769234,5.573700169013084,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2007,IS,False,4528.324297268409,57211.53846153846,7.915054233880917,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2008,IS,False,-1723.1425160495564,18750.0,-9.190093418930967,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2009,IS,False,15894.548335910775,48557.692307692305,32.733327266034074,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2010,IS,False,6601.1068800254725,49056.6037735849,13.456102486205772,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2011,IS,False,-14674.551758212969,36057.692307692305,-40.6974235427773,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2012,IS,False,12487.659378367709,56730.769230769234,22.01214534491935,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2013,IS,False,23237.717877150048,71153.84615384616,32.658414313832495,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2014,IS,False,13679.564903126564,48557.692307692305,28.171777226240845,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2015,OOS / later,False,-7288.878170008538,39903.846153846156,-18.26610432965995,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2016,OOS / later,False,374.00010177865624,50000.0,0.7480002035573124,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2017,OOS / later,False,16675.665056657046,57211.53846153846,29.147380939366936,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2018,OOS / later,False,309.18227928923443,18269.23076923077,1.69236616032002,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2019,OOS / later,False,15539.054430468474,60096.153846153844,25.85698657229954,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2020,OOS / later,False,26248.285824498627,54807.692307692305,47.89160922364662,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2021,OOS / later,False,16860.61897706124,50000.0,33.72123795412248,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2022,OOS / later,False,-13626.342625531135,16346.153846153846,-83.36115488560225,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2023,OOS / later,False,22380.525305991992,46153.846153846156,48.49113816298265,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2024,OOS / later,False,13394.51846252731,50961.53846153846,26.283583398166797,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2025,OOS / later,False,10213.85232119332,50961.53846153846,20.042276252907648,net profit / average invested entry cost
+Nasdaq-100 / Price / MA,NDX,Price,2026,OOS / later,True,11945.86929339543,52717.391304347824,22.66020566994597,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,1985,IS,True,8161.600984692806,18750.000000000004,43.52853858502829,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,1986,IS,False,4281.782741152449,17948.717948717953,23.855646700706494,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,1987,IS,False,24349.041024508188,49358.97435897437,49.330524673029565,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,1988,IS,False,897.3657014379278,18238.993710691826,4.920039535470018,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,1989,IS,False,9543.460794306244,30128.205128205132,31.6761677428037,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,1990,IS,False,5954.683592435089,32692.307692307695,18.214326282742622,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,1991,IS,False,34552.09362913016,44871.794871794875,77.00180865920436,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,1992,IS,False,15779.408394238912,34615.38461538462,45.584957583356854,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,1993,IS,False,2183.7989525541198,31446.54088050315,6.9444806691220995,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,1994,IS,False,-1961.260230226675,35256.41025641026,-5.562847198461115,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,1995,IS,False,8221.087532142876,32692.307692307695,25.146855980672324,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,1996,IS,False,9217.291511732852,42307.692307692305,21.78632539136856,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,1997,IS,False,16176.658896817127,33333.333333333336,48.52997669045138,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,1998,IS,False,41728.31733164564,48717.94871794872,85.65286189127262,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,1999,IS,False,44995.04252581019,36477.98742138365,123.34847864834171,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2000,IS,False,-2676.986921722535,14743.589743589746,-18.15695477342241,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2001,IS,False,12755.363361832919,28846.153846153848,44.21859298768745,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2002,IS,False,13646.074016412487,23717.948717948722,57.53479855568507,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2003,IS,False,1175.909662105143,25641.025641025644,4.586047682210057,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2004,IS,False,8477.133647012524,35849.056603773584,23.64674122587704,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2005,IS,False,-1749.7294985896442,41666.66666666667,-4.199350796615145,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2006,IS,False,5699.050789573928,41666.66666666667,13.677721894977427,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2007,IS,False,6223.041904315585,54487.179487179485,11.421112200861545,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2008,IS,False,-1047.768564847298,17307.69230769231,-6.053773930228832,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2009,IS,False,17138.498955612537,35897.43589743589,47.742961376349214,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2010,IS,False,16264.569249079097,47798.74213836478,34.02719092899443,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2011,IS,False,-10643.70035896916,34615.384615384624,-30.748467703688675,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2012,IS,False,21089.995389570948,41025.64102564103,51.406863762079176,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2013,IS,False,21783.070687699364,75641.02564102564,28.797957858314415,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2014,IS,False,4154.101903518429,54487.17948717949,7.623998787633822,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2015,OOS / later,False,-17409.120700382162,53205.12820512821,-32.72075697903153,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2016,OOS / later,False,-2983.2578753209673,50943.39622641508,-5.856024718222641,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2017,OOS / later,False,9882.635350338183,56410.25641025642,17.51921721196314,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2018,OOS / later,False,-5759.658865177771,38461.53846153846,-14.975113049462205,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2019,OOS / later,False,12622.985346690984,54487.17948717949,23.16689075392698,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2020,OOS / later,False,27308.138529209187,50000.0,54.616277058418376,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2021,OOS / later,False,-126.87942554079928,53459.11949685536,-0.23733916071749506,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2022,OOS / later,False,-16637.52654093597,25641.025641025644,-64.88635350965028,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2023,OOS / later,False,19147.04552429472,39743.58974358975,48.176437125644775,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2024,OOS / later,False,6817.6476440185215,46794.8717948718,14.569219622834101,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2025,OOS / later,False,10992.495407715905,43589.74358974359,25.218077700054135,net profit / average invested entry cost
+Nasdaq-100 / MSA,NDX,MSA,2026,OOS / later,True,8336.117237528786,45652.17391304348,18.26006632982496,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,1985,IS,True,0.0,0.0,,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,1986,IS,False,5808.943016737583,9615.384615384615,60.413007374070865,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,1987,IS,False,13741.947199182003,28846.153846153848,47.638750290497605,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,1988,IS,False,4290.128121052636,23270.44025157232,18.43595597965863,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,1989,IS,False,13714.401298677782,36538.461538461546,37.53415092269708,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,1990,IS,False,2545.2399455519626,21153.846153846152,12.032043378972915,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,1991,IS,False,19954.725614836323,42948.71794871795,46.461749192753224,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,1992,IS,False,-5889.398512257263,19230.769230769234,-30.624872263737764,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,1993,IS,False,1583.731018916238,52201.25786163523,3.033894361538335,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,1994,IS,False,-2449.5208153196145,32051.282051282054,-7.642504943797197,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,1995,IS,False,30413.853922827635,64743.58974358976,46.975853583773365,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,1996,IS,False,17544.241574071813,48717.94871794873,36.01186428362108,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,1997,IS,False,615.0818509606179,28846.15384615385,2.1322837499968084,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,1998,IS,False,39673.575559606776,51282.05128205127,77.36347234123323,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,1999,IS,False,48138.679702724796,52201.257861635226,92.21747075582219,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2000,IS,False,22748.31734490744,25000.000000000004,90.99326937962974,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2001,IS,False,0.0,0.0,,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2002,IS,False,385.34915324416943,3846.153846153846,10.019077984348405,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2003,IS,False,19668.164958366193,42948.71794871795,45.7945333358974,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2004,IS,False,1978.5835681681056,28301.886792452824,6.990995274193975,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2005,IS,False,2201.5147241347004,55769.230769230766,3.9475436432760147,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2006,IS,False,3200.1875371120404,32051.282051282054,9.984585115789566,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2007,IS,False,14903.720753868576,58333.333333333336,25.549235578060415,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2008,IS,False,4964.873827837175,10897.435897435898,45.56001865544701,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2009,IS,False,1668.47487314092,7692.307692307692,21.69017335083196,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2010,IS,False,10855.669491634006,20125.786163522018,53.93910778655645,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2011,IS,False,9.167340815765783,44230.769230769234,0.02072616184434003,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2012,IS,False,13537.707829831634,50641.02564102564,26.732688879161202,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2013,IS,False,8262.35484933434,37820.51282051282,21.846226381290798,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2014,IS,False,11709.274367409758,46794.871794871804,25.022558922135918,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2015,OOS / later,False,2549.815040273592,43589.74358974359,5.849575680627652,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2016,OOS / later,False,5925.801180455834,40251.57232704403,14.72191230769496,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2017,OOS / later,False,15352.213881536154,53205.12820512821,28.85476343999566,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2018,OOS / later,False,1332.430697494885,42307.69230769232,3.1493816486242725,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2019,OOS / later,False,19208.953224102966,55769.230769230766,34.44364026390877,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2020,OOS / later,False,9694.414047575556,25000.0,38.777656190302224,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2021,OOS / later,False,15625.424468725221,54088.05031446542,28.888866168922206,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2022,OOS / later,False,-11533.938634237042,12820.512820512822,-89.96472134704891,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2023,OOS / later,False,6351.646227858029,14102.564102564105,45.038945979356924,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2024,OOS / later,False,5249.2731355195865,36538.46153846154,14.366431739316763,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2025,OOS / later,False,9719.508948114235,38461.53846153846,25.27072326509701,net profit / average invested entry cost
+Nasdaq-100 / TCVD,NDX,TCVD,2026,OOS / later,True,-2084.361268174369,48550.72463768116,-4.293162015045715,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,1985,IS,True,3753.385306359967,20138.88888888889,18.63749945227018,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,1986,IS,False,10698.128560175654,37179.48717948718,28.774276817024173,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,1987,IS,False,18018.05912300141,37820.51282051282,47.6409698845461,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,1988,IS,False,2098.866765129962,19496.85534591195,10.765155343731095,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,1989,IS,False,7495.593833051855,39102.5641025641,19.169059638624415,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,1990,IS,False,-2836.944845022401,14102.564102564105,-20.11651799197702,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,1991,IS,False,22118.75238608336,30128.20512820513,73.41543345168094,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,1992,IS,False,8497.194128130097,28846.15384615385,29.45693964418433,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,1993,IS,False,-828.6216447511688,30817.610062893084,-2.688792683988486,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,1994,IS,False,-1966.5822423340287,27564.102564102563,-7.1345774373048485,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,1995,IS,False,17912.8788940995,39743.58974358975,45.071114636766474,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,1996,IS,False,12256.247156288708,37820.51282051283,32.406348413237936,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,1997,IS,False,14588.50604925584,37179.48717948718,39.23805075317088,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,1998,IS,False,27377.28713280568,34615.384615384624,79.08994060588306,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,1999,IS,False,36242.91344079515,37735.84905660378,96.04372061810713,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2000,IS,False,14657.741447891807,19230.76923076923,76.2202555290374,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2001,IS,False,4287.215532936389,4487.179487179488,95.54366044829663,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2002,IS,False,-1846.1887713270262,10897.435897435898,-16.94149696041271,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2003,IS,False,5474.85090056574,29487.179487179492,18.56688566278816,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2004,IS,False,7732.88424143102,26415.094339622647,29.274490342560284,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2005,IS,False,-3409.5490202538203,31410.25641025641,-10.854890758359101,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2006,IS,False,6084.45893370593,30128.20512820513,20.19522539698138,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2007,IS,False,1179.549191083992,31410.25641025641,3.7552994654918925,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2008,IS,False,-5419.707636686042,19230.76923076923,-28.182479710767417,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2009,IS,False,8918.866330540273,26923.07692307692,33.12721779914959,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2010,IS,False,8525.751250043046,36477.98742138366,23.372318082014548,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2011,IS,False,5040.097382523119,22435.897435897437,22.46443404781733,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2012,IS,False,8812.788197779097,37820.51282051282,23.301609472093883,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2013,IS,False,4276.996418504277,39743.58974358975,10.761474859462373,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2014,IS,False,3592.4461466742214,30128.20512820513,11.923863805982522,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2015,OOS / later,False,-4209.327306430321,15384.615384615387,-27.360627491797086,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2016,OOS / later,False,2630.3832020123955,24528.30188679245,10.723869977435152,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2017,OOS / later,False,8557.919025071431,41025.64102564103,20.85992762361161,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2018,OOS / later,False,4655.107170732692,31410.256410256414,14.820341196618365,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2019,OOS / later,False,6723.293067136081,35897.435897435906,18.72917354416479,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2020,OOS / later,False,6173.109713982558,41666.666666666664,14.81546331355814,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2021,OOS / later,False,8415.281656092964,36477.98742138365,23.069479022737607,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2022,OOS / later,False,-2539.8090284063946,12179.487179487183,-20.853168864810392,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2023,OOS / later,False,19917.010415002238,35256.410256410265,56.49188408618815,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2024,OOS / later,False,3215.048944229493,34615.38461538462,9.287919172218535,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2025,OOS / later,False,9418.580500918906,29487.179487179492,31.941273003116287,net profit / average invested entry cost
+Nasdaq-100 / ER A,NDX,ER,2026,OOS / later,True,-2146.4889027320314,28260.869565217392,-7.595268425051803,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,1985,IS,True,4765.943469062797,14670.13888888889,32.48737796662924,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,1986,IS,False,6445.215438054263,22195.512820512817,29.038371359897912,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,1987,IS,False,18373.44729554435,41626.60256410258,44.13871458101894,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,1988,IS,False,454.81408556943643,21973.270440251574,2.0698515808383653,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,1989,IS,False,12501.519305136579,40625.00000000001,30.772970597259263,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,1990,IS,False,1981.773190218344,26362.179487179485,7.517486144050133,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,1991,IS,False,27480.546569289872,42948.71794871795,63.984556191182385,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,1992,IS,False,6657.870648795913,31009.615384615394,21.47034255735736,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,1993,IS,False,998.4959419366787,35809.74842767296,2.788335539283107,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,1994,IS,False,-1291.6866358464467,31650.641025641035,-4.081075750724975,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,1995,IS,False,17259.06651824701,44871.79487179488,38.46306252637905,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,1996,IS,False,16328.278622488026,45312.5,36.03482178755978,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,1997,IS,False,9192.032339912257,30128.205128205125,30.509724362261963,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,1998,IS,False,35899.8340005941,42307.692307692305,84.85415309231333,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,1999,IS,False,41907.08949057432,38915.09433962264,107.68852087274855,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2000,IS,False,7143.867092025641,19551.282051282054,36.53912348708196,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2001,IS,False,3459.0224048151867,12419.871794871799,27.85070942715711,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2002,IS,False,3239.3419299320085,12740.384615384617,25.425778167013497,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2003,IS,False,9015.945049036993,35096.15384615386,25.689268084927313,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2004,IS,False,5759.96739697468,36084.90566037736,15.962262590308917,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2005,IS,False,-1301.7130724086892,42908.65384615386,-3.0336842471821543,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2006,IS,False,4362.246929940768,37019.23076923078,11.783731966593239,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2007,IS,False,6708.659036634141,50360.57692307692,13.321251356753233,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2008,IS,False,-806.4362224364304,16546.47435897436,-4.873764676032277,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2009,IS,False,10905.097123801126,29767.62820512821,36.63408132033325,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2010,IS,False,10561.774217695405,38364.77987421384,27.52987050186179,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2011,IS,False,-5067.246848460811,34334.9358974359,-14.75828253647396,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2012,IS,False,13982.037698887347,46554.48717948718,30.033705762842356,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2013,IS,False,14390.034958172007,56089.74358974359,25.655376611140948,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2014,IS,False,8283.846830182243,44991.987179487194,18.411826970734527,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2015,OOS / later,False,-6589.377784136857,38020.83333333334,-17.330966226770908,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2016,OOS / later,False,1486.7316522314795,41430.817610062884,3.588468048649796,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2017,OOS / later,False,12617.108328400704,51963.141025641016,24.280880792357873,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2018,OOS / later,False,134.26532058476005,32612.17948717948,0.41170299776358865,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2019,OOS / later,False,13523.571517099626,51562.5,26.22753263922352,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2020,OOS / later,False,17355.987028816482,42868.58974358975,40.48648936815508,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2021,OOS / later,False,10193.611419084657,48506.289308176114,21.01503034858295,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2022,OOS / later,False,-11084.404207277636,16746.794871794875,-66.18821268269133,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2023,OOS / later,False,16949.056868286745,33814.10256410257,50.12422505123662,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2024,OOS / later,False,7169.122046573728,42227.56410256411,16.977351639704004,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2025,OOS / later,False,10086.109294485592,40625.0,24.827345955656842,net profit / average invested entry cost
+Nasdaq-100 - combined strategies,NDX,Combined,2026,OOS / later,True,4012.784090004454,43795.289855072464,9.162592834260428,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,1985,IS,True,0.0,0.0,,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,1986,IS,False,31554.954206804396,74358.97435897436,42.435972898805915,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,1987,IS,False,12943.820727775223,92948.71794871792,13.925765748503002,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,1988,IS,False,-659.328853264451,55974.84276729561,-1.1779021086409853,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,1989,IS,False,8167.532591962721,42948.71794871795,19.016941557405737,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,1990,IS,False,-27.72241082484834,84615.38461538461,-0.03276284915663895,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,1991,IS,False,13779.279319580644,100000.0,13.779279319580644,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,1992,IS,False,-7313.49219192937,61538.461538461546,-11.884424811885225,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,1993,IS,False,-1682.6763130829204,67924.5283018868,-2.4772734609276323,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,1994,IS,False,-5287.733775811503,17948.71794871795,-29.460231036664087,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,1995,IS,False,30458.450770736905,94230.76923076923,32.32325387914937,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,1996,IS,False,27259.888267453294,98076.92307692308,27.794395880540613,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,1997,IS,False,31053.22464661114,100000.0,31.053224646611138,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,1998,IS,False,4826.081073848531,84615.38461538461,5.70355036000281,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,1999,IS,False,-11196.438420988852,74842.76729559748,-14.959947133926281,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2000,IS,False,3076.7243251663167,69871.79487179489,4.403385272715094,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2001,IS,False,-2140.5457680700347,44871.79487179488,-4.770359140270362,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2002,IS,False,-9235.519148375839,26282.05128205129,-35.14002407674709,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2003,IS,False,13414.01402106206,66025.64102564103,20.31637075034642,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2004,IS,False,31772.558352957945,100000.0,31.772558352957944,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2005,IS,False,19825.022726791678,88461.53846153847,22.4108952563732,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2006,IS,False,25291.22337060212,89102.56410256411,28.38439457420094,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2007,IS,False,30057.834191124886,100000.0,30.057834191124886,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2008,IS,False,-16322.867132697487,33974.358974358984,-48.04466552265674,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2009,IS,False,-4467.165216965135,16666.666666666668,-26.802991301790808,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2010,IS,False,3688.460825583432,24528.30188679246,15.037571058147835,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2011,IS,False,2634.5664054958615,68589.7435897436,3.8410500865173307,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2012,IS,False,-2605.145046563586,83333.33333333334,-3.126174055876303,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2013,IS,False,10156.432241036557,73076.92307692308,13.898275698260552,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2014,IS,False,-7002.056910095969,82051.28205128203,-8.533756859179464,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2015,OOS / later,False,5.913635396631435,0.0,,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2016,OOS / later,False,4311.134798073443,63522.01257861637,6.786835969244328,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2017,OOS / later,False,-4767.77037630789,17307.692307692305,-27.547117729778922,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2018,OOS / later,False,-17328.46433421434,55769.23076923079,-31.071729151005012,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2019,OOS / later,False,-3564.1470691745635,19871.79487179487,-17.935707831975222,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2020,OOS / later,False,-2100.225479143206,1282.0512820512822,-163.81758737317006,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2021,OOS / later,False,18979.662459487095,84905.6603773585,22.353824674507024,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2022,OOS / later,False,90056.9430348184,100000.0,90.0569430348184,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2023,OOS / later,False,-17966.35747842118,67307.69230769231,-26.692873967940038,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2024,OOS / later,False,-5137.138339445926,70512.82051282052,-7.285396190486949,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2025,OOS / later,False,8777.923231047811,38461.53846153847,22.822600400724305,net profit / average invested entry cost
+Exxon Mobil / MA crossover,XOM,Cross,2026,OOS / later,True,45585.781546165235,100000.0,45.58578154616524,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,1985,IS,True,6181.489892225596,70833.33333333333,8.726809259612606,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,1986,IS,False,17856.565346790012,52564.102564102555,33.97102675730783,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,1987,IS,False,13825.322488848236,78205.1282051282,17.678281215248564,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,1988,IS,False,8294.483548851102,66666.66666666666,12.441725323276655,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,1989,IS,False,13728.80035671906,66666.66666666666,20.593200535078594,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,1990,IS,False,2586.1250637723133,67307.69230769231,3.842242951890294,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,1991,IS,False,18142.805222421186,96153.84615384616,18.868517431318033,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,1992,IS,False,8797.957341623725,61538.46153846154,14.296680680138554,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,1993,IS,False,741.883399333572,41509.43396226416,1.7872645529399687,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,1994,IS,False,-8036.9418673769105,33974.358974358984,-23.655904364354672,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,1995,IS,False,24799.959494184703,76282.05128205128,32.51087126968751,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,1996,IS,False,25015.167629955104,86538.46153846153,28.90641592794812,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,1997,IS,False,25727.481313316384,85256.41025641024,30.176594623138023,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,1998,IS,False,13824.955980581231,54487.179487179485,25.37286038789026,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,1999,IS,False,5814.626075054519,40251.57232704403,14.44571165521357,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2000,IS,False,1760.8248556759208,53846.153846153866,3.2701033033981375,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2001,IS,False,-1626.959189138608,35256.41025641026,-4.6146478819204155,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2002,IS,False,-8980.200033857487,43589.74358974361,-20.601635371790696,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2003,IS,False,10928.230911509832,63461.53846153846,17.220242648439736,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2004,IS,False,20524.34567239182,65408.80503144654,31.378566941445186,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2005,IS,False,2728.964247910073,30769.230769230766,8.869133805707738,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2006,IS,False,16957.309321588138,44230.76923076924,38.33826455315578,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2007,IS,False,10620.826983813895,42948.71794871796,24.729089693656228,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2008,IS,False,-10248.68346385844,37820.51282051283,-27.098213904439262,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2009,IS,False,-4011.9523033928126,34615.38461538462,-11.59008443202368,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2010,IS,False,3530.816195295658,38364.77987421385,9.203275000852614,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2011,IS,False,4548.754607720766,53205.12820512821,8.549466491619752,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2012,IS,False,139.35815328196622,33333.33333333333,0.41807445984589875,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2013,IS,False,6725.680553422542,33333.33333333333,20.17704166026763,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2014,IS,False,-3349.062413285952,33974.35897435898,-9.8576176692945,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2015,OOS / later,False,-6865.48304310604,41025.64102564103,-16.73461491757097,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2016,OOS / later,False,7460.858283582609,65408.805031446536,11.40650449124649,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2017,OOS / later,False,-5460.491072359262,84615.38461538461,-6.453307630970038,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2018,OOS / later,False,-14432.288893420016,32051.282051282054,-45.028741347470444,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2019,OOS / later,False,-2643.900905933464,30769.23076923077,-8.592677944283757,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2020,OOS / later,False,-14275.736336865928,38461.53846153847,-37.11691447585141,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2021,OOS / later,False,23076.89697507117,39622.64150943396,58.24169236565581,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2022,OOS / later,False,34148.0626642413,35256.41025641026,96.85632319312077,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2023,OOS / later,False,-7737.291947818128,33333.33333333333,-23.21187584345439,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2024,OOS / later,False,4873.294346978422,33333.33333333333,14.61988304093527,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2025,OOS / later,False,11605.812808135292,51282.05128205128,22.63133497586382,net profit / average invested entry cost
+Exxon Mobil / Volume + RSI,XOM,Volume,2026,OOS / later,True,56742.20109033561,69565.21739130434,81.56691406735746,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,1985,IS,True,4051.0023411125876,29861.111111111113,13.566147374888665,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,1986,IS,False,23688.015553666162,56410.25641025641,41.992391208771835,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,1987,IS,False,18492.466319666477,61538.46153846155,30.050257769458018,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,1988,IS,False,-1510.309875470819,16981.1320754717,-8.894047044439265,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,1989,IS,False,3512.0009839979466,8333.333333333332,42.14401180797537,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,1990,IS,False,-63.61304328113329,38461.53846153847,-0.1653939125309465,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,1991,IS,False,8968.39390463871,67307.69230769233,13.324470944034651,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,1992,IS,False,-769.5267107682303,26282.051282051278,-2.9279552897522914,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,1993,IS,False,132.9192449792754,33962.26415094339,0.39137333243897765,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,1994,IS,False,-1942.1453761889134,7692.307692307692,-25.247889890455873,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,1995,IS,False,18768.81603433215,60897.43589743589,30.820371593219114,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,1996,IS,False,8920.262264698744,47435.89743589745,18.804877206662212,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,1997,IS,False,9356.257107194746,69871.79487179487,13.390606502040185,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,1998,IS,False,9170.194022822194,57692.307692307695,15.895002972891803,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,1999,IS,False,1424.1179623992648,52201.257861635226,2.728129590620278,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2000,IS,False,4986.727362037869,36538.461538461546,13.647885411893112,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2001,IS,False,-4232.457437839359,42307.69230769233,-10.003990307620299,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2002,IS,False,-4663.667484387755,14743.589743589746,-31.631831633238683,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2003,IS,False,6864.916581507074,46794.871794871804,14.670232694727442,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2004,IS,False,22437.83992906357,66666.66666666669,33.65675989359535,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2005,IS,False,17465.98097680579,24358.974358974356,71.70244822057114,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2006,IS,False,18658.113145421958,56410.25641025641,33.07574603052075,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2007,IS,False,22405.876080999617,62179.487179487194,36.03419246016432,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2008,IS,False,-4860.877441713819,6410.256410256411,-75.82968809073557,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2009,IS,False,-255.16975308652036,9615.384615384613,-2.6537654320998123,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2010,IS,False,2556.142925285967,4402.515723270441,58.06096073149552,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2011,IS,False,4342.085010395851,29487.179487179492,14.725331774385927,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2012,IS,False,-3053.6262629923876,37179.487179487194,-8.213201672876075,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2013,IS,False,8089.533535544062,41025.64102564103,19.71823799288865,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2014,IS,False,486.07427517301403,43589.74358974361,1.1151115724557377,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2015,OOS / later,False,5.842791088856757,0.0,,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2016,OOS / later,False,534.3085603257641,20125.786163522014,2.6548456591186405,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2017,OOS / later,False,0.0,0.0,,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2018,OOS / later,False,-6746.079350203043,8333.333333333332,-80.95295220243652,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2019,OOS / later,False,1526.3736420616042,19871.79487179487,7.681106069729363,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2020,OOS / later,False,0.0,0.0,,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2021,OOS / later,False,11213.042021531845,40251.57232704403,27.857401272243173,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2022,OOS / later,False,35297.51912416611,58974.35897435896,59.8523150366295,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2023,OOS / later,False,29.536543309688568,26923.076923076922,0.10970716086455755,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2024,OOS / later,False,-1116.1447236272506,51923.076923076944,-2.1496120603191486,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2025,OOS / later,False,4276.894316900289,38461.53846153847,11.119925223940749,net profit / average invested entry cost
+Exxon Mobil / TCVD,XOM,TCVD,2026,OOS / later,True,33070.982107747346,66666.66666666669,49.606473161621004,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,1985,IS,True,3410.8307444460606,33564.81481481482,10.161923321384124,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,1986,IS,False,24366.511702420197,61111.11111111113,39.872473694869406,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,1987,IS,False,15087.203178763306,77564.10256410259,19.451270213942767,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,1988,IS,False,2041.6149400386107,46540.88050314467,4.3867131819748515,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,1989,IS,False,8469.444644226578,39316.23931623932,21.54184833422847,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,1990,IS,False,831.5965365554448,63461.53846153849,1.3103945424510033,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,1991,IS,False,13630.15948221351,87820.51282051284,15.520473570987642,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,1992,IS,False,238.31281297537612,49786.324786324796,0.47867122949560514,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,1993,IS,False,-269.29122292335757,47798.74213836478,-0.5633855848001823,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,1994,IS,False,-5088.940339792442,19871.794871794875,-25.60886106476196,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,1995,IS,False,24675.742099751256,77136.75213675215,31.98960471657503,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,1996,IS,False,20398.439387369046,77350.42735042736,26.371463075383183,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,1997,IS,False,22045.65435570742,85042.73504273506,25.923030749927314,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,1998,IS,False,9273.74369241732,65598.29059829061,14.13717279495539,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,1999,IS,False,-1319.2314611783563,55765.19916142558,-2.365689499932616,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2000,IS,False,3274.7588476267015,53418.803418803414,6.130348562757185,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2001,IS,False,-2666.654131682667,40811.965811965805,-6.534000699620358,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2002,IS,False,-7626.462222207027,28205.128205128203,-27.03927515146128,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2003,IS,False,10402.387171359655,58760.683760683765,17.702971622532065,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2004,IS,False,24911.581318137778,77358.49056603773,32.202775850275664,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2005,IS,False,13339.989317169175,47863.247863247845,27.87104910908561,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2006,IS,False,20302.215279204072,63247.86324786326,32.099448481984815,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2007,IS,False,21028.179085312793,68376.06837606839,30.753711912269953,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2008,IS,False,-10477.47601275658,26068.37606837607,-40.19228503254163,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2009,IS,False,-2911.429091148156,20299.145299145297,-14.342619101656183,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2010,IS,False,3258.4733153883517,22431.865828092246,14.526091321871435,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2011,IS,False,3841.802007870826,50427.350427350444,7.618488727472653,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2012,IS,False,-1839.8043854246691,51282.05128205127,-3.587618551578106,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2013,IS,False,8323.882110001054,49145.299145299155,16.93729055426301,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2014,IS,False,-3288.3483494029697,53205.12820512822,-6.180510150685098,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2015,OOS / later,False,-2284.575538873518,13675.213675213678,-16.705958628012596,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2016,OOS / later,False,4102.100547327271,49685.53459119498,8.256126418038429,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2017,OOS / later,False,-3409.42048288905,33974.35897435897,-10.035275383597961,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2018,OOS / later,False,-12835.610859279132,32051.282051282054,-40.04710588095089,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2019,OOS / later,False,-1560.5581110154737,23504.273504273497,-6.639465417774927,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2020,OOS / later,False,-5458.653938669711,13247.86324786325,-41.204032956410074,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2021,OOS / later,False,17756.533818696716,54926.6247379455,32.327735234802795,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2022,OOS / later,False,53167.5082744086,64743.589743589735,82.12011179017568,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2023,OOS / later,False,-8558.037627643203,42521.367521367516,-20.126440249934774,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2024,OOS / later,False,-459.99623869825183,51923.07692307692,-0.8859186819373739,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2025,OOS / later,False,8220.210118694464,42735.04273504275,19.23529167774504,net profit / average invested entry cost
+Exxon Mobil - combined strategies,XOM,Combined,2026,OOS / later,True,45132.988248082744,78743.96135265702,57.31612618008053,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,1985,IS,True,3567.945732928977,29578.99305555555,12.062431355346096,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,1986,IS,False,10719.397118908912,45072.11538461538,23.782769074485905,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,1987,IS,False,13660.137665616334,52276.97649572649,26.13031315369399,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,1988,IS,False,-1394.5047768434815,28570.492662473793,-4.880926602554209,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,1989,IS,False,9731.615011551026,37827.19017094018,25.726507751630738,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,1990,IS,False,-481.16253447263915,36852.297008547015,-1.3056514071864909,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,1991,IS,False,10622.659960771154,51231.971153846156,20.734435395569736,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,1992,IS,False,1289.5362087205576,37680.28846153846,3.422309810703362,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,1993,IS,False,2572.897442061209,41060.66561844864,6.266088002492587,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,1994,IS,False,-2732.0508391683343,32405.18162393162,-8.43090734955388,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,1995,IS,False,14434.046585984337,55325.18696581197,26.089467343153874,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,1996,IS,False,11098.736204940635,51609.24145299147,21.505327132253967,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,1997,IS,False,11354.28715539456,43579.72756410257,26.054057218905832,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,1998,IS,False,15334.539852758962,44364.31623931624,34.56503143210689,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,1999,IS,False,13082.235908253295,41083.59538784067,31.84296745392733,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2000,IS,False,289.7948126395635,32351.762820512817,0.8957620462518272,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2001,IS,False,-61.092666212271126,26682.69230769231,-0.22895990220094403,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2002,IS,False,2208.63596929309,26976.49572649573,8.187260464389434,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2003,IS,False,9634.013918526247,46928.418803418805,20.529167962983646,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2004,IS,False,9247.344265652775,52011.26834381552,17.779501558247127,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2005,IS,False,5697.815824733147,48490.9188034188,11.750274000441149,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2006,IS,False,11121.050309397611,49736.244658119664,22.36005228348508,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2007,IS,False,11423.201015567067,57194.84508547008,19.97243107922858,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2008,IS,False,-2974.9603069464893,21778.17841880342,-13.660280716489535,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2009,IS,False,8145.158774807792,34281.517094017094,23.75962170072487,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2010,IS,False,8881.181170520445,38839.7536687631,22.866213947343187,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2011,IS,False,1694.971346807195,42391.159188034195,3.9984076379907925,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2012,IS,False,3497.3973086121505,45145.56623931625,7.746934195204194,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2013,IS,False,9244.610074345637,43265.892094017094,21.366969746647158,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2014,IS,False,1415.064765085665,45626.33547008547,3.1014210335025494,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2015,OOS / later,False,-5025.2859844433315,27130.07478632479,-18.522934507266385,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2016,OOS / later,False,3484.13767460609,46947.06498951782,7.421417452579871,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2017,OOS / later,False,5120.135275479683,45633.01282051283,11.220243764352315,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2018,OOS / later,False,-4196.414157308506,31173.210470085472,-13.461604031241766,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2019,OOS / later,False,7935.8157847261955,46083.733974358984,17.220427036449973,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2020,OOS / later,False,6118.829414812789,36538.461538461546,16.746269977382365,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2021,OOS / later,False,9344.503255273736,46455.71278825996,20.1148635860243,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2022,OOS / later,False,7937.266411619613,31697.382478632484,25.04076296195814,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2023,OOS / later,False,6163.3761335329,45229.033119658125,13.627034911905028,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2024,OOS / later,False,8076.185983099237,51208.60042735043,15.771151555990894,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2025,OOS / later,False,16303.751652156332,44414.396367521374,36.70825900063041,net profit / average invested entry cost
+Four assets - combined strategies,Portfolio,Combined,2026,OOS / later,True,13844.39962733162,49766.00241545895,27.81899078763678,net profit / average invested entry cost
+S&P 500 - asset returns,SPX,Asset,1985,IS,True,,,17.343111459441317,simple annual price return
+Gold - asset returns,XAUUSD,Asset,1985,IS,True,,,7.3409461663947795,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,1985,IS,True,,,5.500281633635584,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,1985,IS,True,,,11.36950904392764,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,1985,IS,True,,,10.38846207584983,simple annual price return
+S&P 500 - asset returns,SPX,Asset,1986,IS,False,,,17.799723295644277,simple annual price return
+Gold - asset returns,XAUUSD,Asset,1986,IS,False,,,19.452887537993924,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,1986,IS,False,,,8.708215319555723,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,1986,IS,False,,,36.42691415313226,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,1986,IS,False,,,20.596935076581545,simple annual price return
+S&P 500 - asset returns,SPX,Asset,1987,IS,False,,,2.069496193098974,simple annual price return
+Gold - asset returns,XAUUSD,Asset,1987,IS,False,,,24.580152671755727,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,1987,IS,False,,,10.669185443301998,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,1987,IS,False,,,9.863945578231291,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,1987,IS,False,,,11.795694971596998,simple annual price return
+S&P 500 - asset returns,SPX,Asset,1988,IS,False,,,10.193230964567723,simple annual price return
+Gold - asset returns,XAUUSD,Asset,1988,IS,False,,,-15.788398692810457,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,1988,IS,False,,,12.153495112096513,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,1988,IS,False,,,8.978328173374607,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,1988,IS,False,,,3.8841638893070964,simple annual price return
+S&P 500 - asset returns,SPX,Asset,1989,IS,False,,,27.250468097364223,simple annual price return
+Gold - asset returns,XAUUSD,Asset,1989,IS,False,,,-1.722047053116671,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,1989,IS,False,,,26.168199060521992,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,1989,IS,False,,,13.636363636363647,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,1989,IS,False,,,16.333245935283298,simple annual price return
+S&P 500 - asset returns,SPX,Asset,1990,IS,False,,,-6.983588002263708,simple annual price return
+Gold - asset returns,XAUUSD,Asset,1990,IS,False,,,-2.22112537018756,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,1990,IS,False,,,-10.907590964982528,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,1990,IS,False,,,3.2499999999999973,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,1990,IS,False,,,-4.21557608435845,simple annual price return
+S&P 500 - asset returns,SPX,Asset,1991,IS,False,,,23.64930640058407,simple annual price return
+Gold - asset returns,XAUUSD,Asset,1991,IS,False,,,-10.398788490661282,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,1991,IS,False,,,58.84565239193662,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,1991,IS,False,,,12.832929782082324,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,1991,IS,False,,,21.232275020985433,simple annual price return
+S&P 500 - asset returns,SPX,Asset,1992,IS,False,,,8.195148354081594,simple annual price return
+Gold - asset returns,XAUUSD,Asset,1992,IS,False,,,-6.084507042253529,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,1992,IS,False,,,12.876850711872967,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,1992,IS,False,,,6.652360515021449,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,1992,IS,False,,,5.40996313468062,simple annual price return
+S&P 500 - asset returns,SPX,Asset,1993,IS,False,,,6.066807649453132,simple annual price return
+Gold - asset returns,XAUUSD,Asset,1993,IS,False,,,17.54649070185963,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,1993,IS,False,,,11.38829846739009,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,1993,IS,False,,,1.6096579476861272,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,1993,IS,False,,,9.152813691597245,simple annual price return
+S&P 500 - asset returns,SPX,Asset,1994,IS,False,,,-1.1319541215564333,simple annual price return
+Gold - asset returns,XAUUSD,Asset,1994,IS,False,,,-1.9137535085480994,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,1994,IS,False,,,1.503967058350919,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,1994,IS,False,,,-3.7623762376237657,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,1994,IS,False,,,-1.326029202344345,simple annual price return
+S&P 500 - asset returns,SPX,Asset,1995,IS,False,,,33.55812390224862,simple annual price return
+Gold - asset returns,XAUUSD,Asset,1995,IS,False,,,0.96253902185226,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,1995,IS,False,,,42.53592895836942,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,1995,IS,False,,,32.51028806584362,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,1995,IS,False,,,27.391719987078474,simple annual price return
+S&P 500 - asset returns,SPX,Asset,1996,IS,False,,,22.86948192164695,simple annual price return
+Gold - asset returns,XAUUSD,Asset,1996,IS,False,,,-4.380314351971137,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,1996,IS,False,,,44.940388386581745,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,1996,IS,False,,,24.068322981366453,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,1996,IS,False,,,21.874469734406002,simple annual price return
+S&P 500 - asset returns,SPX,Asset,1997,IS,False,,,23.74106423182125,simple annual price return
+Gold - asset returns,XAUUSD,Asset,1997,IS,False,,,-20.183239019132316,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,1997,IS,False,,,14.233886899986835,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,1997,IS,False,,,21.52690863579474,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,1997,IS,False,,,9.829655187117627,simple annual price return
+S&P 500 - asset returns,SPX,Asset,1998,IS,False,,,30.947397646455798,simple annual price return
+Gold - asset returns,XAUUSD,Asset,1998,IS,False,,,-3.443619176232271,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,1998,IS,False,,,89.29845713626882,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,1998,IS,False,,,22.966014418125646,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,1998,IS,False,,,34.9420625061545,simple annual price return
+S&P 500 - asset returns,SPX,Asset,1999,IS,False,,,19.8145595994357,simple annual price return
+Gold - asset returns,XAUUSD,Asset,1999,IS,False,,,0.5244755244755206,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,1999,IS,False,,,105.30168274974719,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,1999,IS,False,,,7.95644891122278,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,1999,IS,False,,,33.399291696220295,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2000,IS,False,,,-10.12421303386082,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2000,IS,False,,,-5.356521739130427,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2000,IS,False,,,-36.844464296486855,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2000,IS,False,,,7.913110938712187,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2000,IS,False,,,-11.103022032691479,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2001,IS,False,,,-12.078000757288908,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2001,IS,False,,,1.5435501653803696,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2001,IS,False,,,-30.7712382194824,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2001,IS,False,,,-8.485981308411217,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2001,IS,False,,,-12.447917529950539,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2002,IS,False,,,-24.59841000508178,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2002,IS,False,,,26.31197973217516,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2002,IS,False,,,-38.447260622942814,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2002,IS,False,,,-12.921065862242331,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2002,IS,False,,,-12.413689189522941,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2003,IS,False,,,25.184482876790582,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2003,IS,False,,,18.0515759312321,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2003,IS,False,,,44.69710648350551,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2003,IS,False,,,15.6177829099307,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2003,IS,False,,,25.88773705036472,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2004,IS,False,,,10.587741470403046,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2004,IS,False,,,6.310679611650483,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2004,IS,False,,,12.276815424455378,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2004,IS,False,,,27.989987515605506,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2004,IS,False,,,14.291306005528604,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2005,IS,False,,,3.0010231698461842,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2005,IS,False,,,17.52739726027397,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2005,IS,False,,,1.4853978688201375,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2005,IS,False,,,9.578640183113585,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2005,IS,False,,,7.898114620513469,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2006,IS,False,,,13.619431382130752,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2006,IS,False,,,23.676593430075577,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2006,IS,False,,,6.789445258614313,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2006,IS,False,,,36.42513797400746,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2006,IS,False,,,20.127652011207026,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2007,IS,False,,,4.243813015582032,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2007,IS,False,,,32.01602136181576,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2007,IS,False,,,19.92998576640592,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2007,IS,False,,,23.97233459480621,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2007,IS,False,,,20.040538684652482,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2008,IS,False,,,-40.966797205256725,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2008,IS,False,,,3.417094993337133,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2008,IS,False,,,-43.739348733000995,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2008,IS,False,,,-18.747368421052634,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2008,IS,False,,,-25.009104841493304,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2009,IS,False,,,29.065077910174164,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2009,IS,False,,,27.190520018407717,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2009,IS,False,,,57.73383171145727,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2009,IS,False,,,-11.05065422982252,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2009,IS,False,,,25.73469385255416,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2010,IS,False,,,11.643349193949293,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2010,IS,False,,,28.57608046746387,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2010,IS,False,,,18.612303714739543,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2010,IS,False,,,6.495776288960098,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2010,IS,False,,,16.331877416278203,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2011,IS,False,,,-0.0031805604147616684,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2011,IS,False,,,10.099826938499845,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2011,IS,False,,,2.703956382533068,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2011,IS,False,,,15.919023522975916,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2011,IS,False,,,7.179906570898517,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2012,IS,False,,,11.516380407124704,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2012,IS,False,,,5.818629095381844,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2012,IS,False,,,14.422938430947397,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2012,IS,False,,,0.4011562530859214,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2012,IS,False,,,8.039776046634966,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2013,IS,False,,,31.300670978230638,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2013,IS,False,,,-26.730705131611366,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2013,IS,False,,,37.12686847405748,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2013,IS,False,,,19.283182222892826,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2013,IS,False,,,15.245004135892396,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2014,IS,False,,,13.433800369284231,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2014,IS,False,,,-1.3905508800036936,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2014,IS,False,,,20.70693504792922,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2014,IS,False,,,-8.176534331592954,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2014,IS,False,,,6.143412551404202,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2015,OOS / later,False,,,-1.3299693120832012,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2015,OOS / later,False,,,-10.05293636353759,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2015,OOS / later,False,,,7.155159025425983,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2015,OOS / later,False,,,-14.891106104495222,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2015,OOS / later,False,,,-4.779713188672507,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2016,OOS / later,False,,,8.62886282805837,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2016,OOS / later,False,,,7.002637411852031,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2016,OOS / later,False,,,5.210079670846679,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2016,OOS / later,False,,,13.77788982730368,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2016,OOS / later,False,,,8.65486743451519,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2017,OOS / later,False,,,19.41996489237683,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2017,OOS / later,False,,,13.167391738522616,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2017,OOS / later,False,,,31.515620052553462,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2017,OOS / later,False,,,-7.334367383115447,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2017,OOS / later,False,,,14.192152325084365,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2018,OOS / later,False,,,-7.026828894266568,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2018,OOS / later,False,,,-1.6792672455796964,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2018,OOS / later,False,,,-1.7376907707748912,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2018,OOS / later,False,,,-18.49593495934959,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2018,OOS / later,False,,,-7.234930467492687,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2019,OOS / later,False,,,30.344283794765346,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2019,OOS / later,False,,,17.931622757659426,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2019,OOS / later,False,,,39.54818170102477,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2019,OOS / later,False,,,2.5231040046941544,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2019,OOS / later,False,,,22.58679806453592,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2020,OOS / later,False,,,14.291269806976503,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2020,OOS / later,False,,,24.380679107238223,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2020,OOS / later,False,,,44.921196947205466,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2020,OOS / later,False,,,-40.4778938331664,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2020,OOS / later,False,,,10.77881300706345,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2021,OOS / later,False,,,28.70949971104977,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2021,OOS / later,False,,,-2.701703328713445,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2021,OOS / later,False,,,28.39326400613413,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2021,OOS / later,False,,,47.09134615384614,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2021,OOS / later,False,,,25.373101635579147,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2022,OOS / later,False,,,-19.443203061564894,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2022,OOS / later,False,,,-0.2725868409181098,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2022,OOS / later,False,,,-32.96747400668315,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2022,OOS / later,False,,,80.25821212616442,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2022,OOS / later,False,,,6.893737054249568,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2023,OOS / later,False,,,24.23056187149857,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2023,OOS / later,False,,,13.114448483652176,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2023,OOS / later,False,,,53.80527762140632,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2023,OOS / later,False,,,-9.356300997280142,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2023,OOS / later,False,,,20.44849674481923,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2024,OOS / later,False,,,25.179776176040193,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2024,OOS / later,False,,,27.100006301594306,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2024,OOS / later,False,,,27.618585163910115,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2024,OOS / later,False,,,6.501300260052001,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2024,OOS / later,False,,,21.599916975399154,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2025,OOS / later,False,,,16.06303960072686,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2025,OOS / later,False,,,72.8889965236925,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2025,OOS / later,False,,,19.426128367527262,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2025,OOS / later,False,,,11.861382419233646,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2025,OOS / later,False,,,30.059886727795067,simple annual price return
+S&P 500 - asset returns,SPX,Asset,2026,OOS / later,True,,,9.115794486251705,simple annual price return
+Gold - asset returns,XAUUSD,Asset,2026,OOS / later,True,,,-14.30608773915173,simple annual price return
+Nasdaq-100 - asset returns,NDX,Asset,2026,OOS / later,True,,,8.966270950620103,simple annual price return
+Exxon Mobil - asset returns,XOM,Asset,2026,OOS / later,True,,,43.2205524305264,simple annual price return
+Four assets - annual initial equal weights,Portfolio,Asset,2026,OOS / later,True,,,11.749132532061621,simple annual price return
