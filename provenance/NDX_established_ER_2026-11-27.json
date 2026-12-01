@@ -1,0 +1,97 @@
+{
+  "asset": "NDX",
+  "family": "ER",
+  "name": "Directional efficiency ER A",
+  "timeframe": "weekly",
+  "long_only": true,
+  "status": "established_canonical",
+  "adopted": "2026-11-27",
+  "authorization": "User explicitly requested adding Nasdaq ER to its canonical portfolio and using all four strategies.",
+  "source_model_id": "NDX_55c349303ce5",
+  "parameters": [
+    {
+      "direction_weeks": 10,
+      "er_weeks": 3,
+      "entry_threshold": 0.45,
+      "exit_threshold": 0.35
+    },
+    {
+      "direction_weeks": 48,
+      "er_weeks": 11,
+      "entry_threshold": 0.4,
+      "exit_threshold": 0.3
+    },
+    {
+      "direction_weeks": 72,
+      "er_weeks": 38,
+      "entry_threshold": 0.55,
+      "exit_threshold": 0.45
+    }
+  ],
+  "source_params_encoded": [
+    [
+      10,
+      3,
+      9,
+      2
+    ],
+    [
+      48,
+      11,
+      8,
+      2
+    ],
+    [
+      72,
+      38,
+      11,
+      2
+    ]
+  ],
+  "source_encoding": "Each source tuple is [direction weeks, ER weeks, entry threshold times 20, exit buffer times 20]. Human-readable parameters above use actual thresholds.",
+  "mode": "Independent direction and ER lookbacks",
+  "sleeves": 3,
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "exit_buffer": 0.1,
+  "er_formula": "abs(close[t]-close[t-E]) / sum(abs(close[i]-close[i-1]), i=t-E+1..t). Zero denominator returns 0; round ER to 10 decimals before comparisons.",
+  "entry": "When flat, close[t] > close[t-D] AND ER(E) > entry_threshold. No crossover required.",
+  "exit": "When long, ER(E) < exit_threshold. Direction failure alone does not exit. Equality retains the current state.",
+  "signal_timing": "Completed weekly close; next observed weekly-open fills.",
+  "price_stop": false,
+  "ATR_stop": false,
+  "regime_filter": false,
+  "total_fixed_entry_allocation_usd": 100000,
+  "accounting_ledger_usd": 1000000,
+  "fractional_units": true,
+  "compounding": false,
+  "entry_dollars_per_sleeve": 33333.333333333336,
+  "commission_per_side": 0.001,
+  "slippage_ticks": 1,
+  "native_tick": 0.01,
+  "standalone_sizing_note": "The $100,000 is a standalone strategy comparison budget. Portfolio nesting scales this allocation; it is not an additional $100,000 allocation.",
+  "within_NDX_portfolio_weight": 0.25,
+  "within_NDX_portfolio_sleeve_weights": [
+    0.08333333333333333,
+    0.08333333333333333,
+    0.08333333333333333
+  ],
+  "requested_evaluation_start": "1985-02-01",
+  "first_weekly_label": "1985-02-01",
+  "training_end": "2014-12-31",
+  "later_start": "2015-01-01",
+  "cutoff": "2026-11-13",
+  "warmup": "Retain saved ER convention: at most 75 contiguous pre-start weekly observations; no pre-start P&L. Later indicators may use prior history. Each independent replay starts flat; full replay is continuous.",
+  "final_positions": "Marked to market, not forcibly liquidated.",
+  "drawdown_denominator_usd": 100000,
+  "adoption_note": "Underlying configuration was frozen from training research; ER A was shortlisted using full-history Sharpe and adopted after later and portfolio comparisons. Not untouched out-of-sample validation.",
+  "source": "output/Directional efficiency ER exit research/results.csv",
+  "source_sha256": "2942577269e4a8c913604d4b87be84bd8cc57380ce1a5ffb5972bde2caaffba9",
+  "source_protocol": "output/Directional efficiency ER exit research/protocol.json",
+  "source_protocol_sha256": "86590cc984f3b3350e7e83f2cfe85a1b294b4fc6869094a61f1e8fbfa1c34d94",
+  "saved_metrics": "output/Canonical selections/NDX_established_ER_metrics.csv",
+  "portfolio_metrics": "output/Canonical selections/NDX_selected_four_strategy_metrics.csv"
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "asset": "NDX",
+    "family": "MSA",
+    "model": "SIM three sleeves",
+    "scored_candidates": 55,
+    "canonical_robust_score": 1.0085783647276858,
+    "canonical_raw_IS_sharpe": 1.0444116031962356,
+    "canonical_robust_rank": 1,
+    "highest_raw_IS_sharpe": 1.0444116031962356,
+    "highest_raw_IS_robust_score": 1.0085783647276858,
+    "highest_raw_IS_dd_pct": 17.25085190955404,
+    "source": "output\\Revised MSA momentum and TCVD sleeves\\portfolios\\NDX_MSA_IS_SIM_three_sleeves_ranked.csv"
+  },
+  {
+    "asset": "XAUUSD",
+    "family": "TCVD",
+    "model": "Three-sleeve TCVD",
+    "scored_candidates": 55,
+    "canonical_robust_score": 0.7767628595357979,
+    "canonical_raw_IS_sharpe": 0.8512812759784093,
+    "canonical_robust_rank": 1,
+    "highest_raw_IS_sharpe": 0.8512812759784093,
+    "highest_raw_IS_robust_score": 0.7767628595357979,
+    "highest_raw_IS_dd_pct": 20.589844594056952,
+    "source": "output\\Revised MSA momentum and TCVD sleeves\\portfolios\\XAUUSD_TCVD_IS_Three-sleeve_TCVD_ranked.csv"
+  }
+]

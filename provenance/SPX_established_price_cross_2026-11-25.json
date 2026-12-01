@@ -1,0 +1,58 @@
+{
+  "asset": "SPX",
+  "timeframe": "weekly",
+  "status": "established_canonical",
+  "adopted": "2026-11-25",
+  "total_fixed_entry_allocation_usd": 100000,
+  "accounting_ledger_usd": 1000000,
+  "commission_per_side": 0.001,
+  "slippage_ticks": 1,
+  "compounding": false,
+  "requested_evaluation_start": "1928-01-01",
+  "first_weekly_label": "1928-01-06",
+  "training_end": "2014-12-31",
+  "later_start": "2015-01-01",
+  "cutoff": "2026-11-13",
+  "fit": "Frozen IS-selected settings",
+  "adoption_note": "User adopted after reviewing training and later results; not a new untouched OOS validation.",
+  "source": "output/Lower drawdown Donchian and Price MA research/comparison_metrics.csv",
+  "source_sha256": "62c14fe1028c44aae7beaf41138803ec3ff9ca5d0202a09568b8bb9ffedece47",
+  "source_report": "output/Lower drawdown Donchian and Price MA research/pdf/Lower_drawdown_Donchian_and_Price_MA.pdf",
+  "source_report_sha256": "b2387b9f8a79fe02fc4a3f7ac66940f24c528edceb7ed94487bdb3f12645fb09",
+  "family": "Price moving-average cross",
+  "parameters": [
+    {
+      "type": "SMA",
+      "length": 17,
+      "ATR_length": 58,
+      "ATR_multiplier": 0.5
+    },
+    {
+      "type": "SMA",
+      "length": 21,
+      "ATR_length": 3,
+      "ATR_multiplier": 0.75
+    },
+    {
+      "type": "SMA",
+      "length": 46,
+      "ATR_length": 29,
+      "ATR_multiplier": 5
+    }
+  ],
+  "sleeves": 3,
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "entry_dollars_per_sleeve": 33333.333333333336,
+  "ATR_enabled": true,
+  "regime_filter": false,
+  "source_model": "SMA ATR 3 sleeves | DD <30",
+  "source_report_page": 7,
+  "entry": "Weekly close crosses strictly above its own current SMA; prior close <= prior SMA. Each sleeve independent.",
+  "exit": "Weekly close below own SMA OR below ratcheting price ATR trail; next available weekly-open fill.",
+  "ATR_rule": "Wilder ATR; highest high since entry; ratchet upward; weekly-close stop signal, next-open fill. No intrabar resting ATR stop.",
+  "supersedes": "SPX EMA20/EMA30/SMA45 without ATR"
+}

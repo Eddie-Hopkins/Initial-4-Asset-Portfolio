@@ -1,0 +1,5 @@
+asset,raw_first,first_evaluation_bar,last_bar,source,source_sha256
+SPX,1871-02-03,1985-02-01,2026-11-13,output\Selected canonical continuous history\inputs\SPX_canonical.csv,ddd572cc67a12bd8a26553506d11f2b81b1ca47ad52fb737e579499faf81a6ce
+XAUUSD,1833-01-11,1985-02-01,2026-11-13,output\Selected canonical continuous history\inputs\XAUUSD_canonical.csv,21268a6487625936e56bfd17d411bd86e1cf4e42a9bd30fefb537de7099009ea
+NDX,1985-02-01,1985-02-01,2026-11-13,output\Selected canonical continuous history\inputs\NDX_canonical.csv,368c93fb5c1c10bb78012f376cb0f47a2a86297c0a3df78f84dd35485138d142
+XOM,1962-01-05,1985-02-01,2026-11-13,output\Selected canonical continuous history\inputs\XOM_canonical.csv,39b64b72e4ead0c57bf7b323c5eaaa0eec6fb68b6319c7c33b41a6dbae28ba4f

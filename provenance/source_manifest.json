@@ -1,0 +1,186 @@
+[
+  {
+    "source": "output\\Selected canonical continuous history\\curves\\SPX_bb7b1a42bca46e6e.csv.gz",
+    "destination": "data/histories/SPX_DC.csv.gz",
+    "transformation": "Equity/cash shifted from $1m ledger to $100k initial capital; cumulative realized and events from verified price-only replay; original deployed capital retained.",
+    "source_sha256": "6bcb28aabf7af8a8210892145f3e096e061ba42a8f20ccdb55661fd3ad3466b9"
+  },
+  {
+    "source": "output\\Selected canonical continuous history\\curves\\SPX_e405a0a385acb8be.csv.gz",
+    "destination": "data/histories/SPX_Price.csv.gz",
+    "transformation": "Equity/cash shifted from $1m ledger to $100k initial capital; cumulative realized and events from verified price-only replay; original deployed capital retained.",
+    "source_sha256": "141a0da653e2d67b09afd2e06a1018f11a071b4a7966605c1130e0c188e6a92c"
+  },
+  {
+    "source": "output\\Selected canonical continuous history\\curves\\SPX_01bd3098f0d6c749.csv.gz",
+    "destination": "data/histories/SPX_MSA.csv.gz",
+    "transformation": "Equity/cash shifted from $1m ledger to $100k initial capital; cumulative realized and events from verified price-only replay; original deployed capital retained.",
+    "source_sha256": "dc81a4d20d94e3d77ebe3b6a3c359fb1cdcbc8128db84ef35e6969892e1a15a3"
+  },
+  {
+    "source": "output\\Selected canonical continuous history\\curves\\SPX_74e1bc9c0fc0f028.csv.gz",
+    "destination": "data/histories/SPX_TCVD.csv.gz",
+    "transformation": "Equity/cash shifted from $1m ledger to $100k initial capital; cumulative realized and events from verified price-only replay; original deployed capital retained.",
+    "source_sha256": "d42d945b46749b65e57cc222e1aaa50c23491b38270d6421670dd2514ea3a4ac"
+  },
+  {
+    "source": "output\\Selected canonical continuous history\\curves\\XAUUSD_27f16b9c40f9699a.csv.gz",
+    "destination": "data/histories/XAUUSD_Price.csv.gz",
+    "transformation": "Equity/cash shifted from $1m ledger to $100k initial capital; cumulative realized and events from verified price-only replay; original deployed capital retained.",
+    "source_sha256": "20c71ead849211199999263345422368acfef1215d14a04fcc2994803b7aea86"
+  },
+  {
+    "source": "output\\Selected canonical continuous history\\curves\\XAUUSD_a932023d7c0957bf.csv.gz",
+    "destination": "data/histories/XAUUSD_MSA.csv.gz",
+    "transformation": "Equity/cash shifted from $1m ledger to $100k initial capital; cumulative realized and events from verified price-only replay; original deployed capital retained.",
+    "source_sha256": "4029e96634743fe66e6153510e2cf79a6e465b1e7c46ed9bb08fe65a3284c814"
+  },
+  {
+    "source": "output\\Selected canonical continuous history\\curves\\XAUUSD_10e824749ae9a04a.csv.gz",
+    "destination": "data/histories/XAUUSD_TCVD.csv.gz",
+    "transformation": "Equity/cash shifted from $1m ledger to $100k initial capital; cumulative realized and events from verified price-only replay; original deployed capital retained.",
+    "source_sha256": "bbd90a91938334e26f7c8c5231b199360ca537c1d66c143a0b5b52b76318b295"
+  },
+  {
+    "source": "output\\Selected canonical continuous history\\curves\\NDX_563f6d5d2592bca0.csv.gz",
+    "destination": "data/histories/NDX_Price.csv.gz",
+    "transformation": "Equity/cash shifted from $1m ledger to $100k initial capital; cumulative realized and events from verified price-only replay; original deployed capital retained.",
+    "source_sha256": "c4606a84136b8c6ed2c6b8428d46aaa5281a6a8a022dea0d9cefda5808683fe4"
+  },
+  {
+    "source": "output\\Selected canonical continuous history\\curves\\NDX_9a6d7b07fa0916d5.csv.gz",
+    "destination": "data/histories/NDX_MSA.csv.gz",
+    "transformation": "Equity/cash shifted from $1m ledger to $100k initial capital; cumulative realized and events from verified price-only replay; original deployed capital retained.",
+    "source_sha256": "8ff7b39f1f2896c7b20c465237b398d5463528d540c80cda74aa811c10ecf25f"
+  },
+  {
+    "source": "output\\Selected canonical continuous history\\curves\\NDX_7a038b00783cb216.csv.gz",
+    "destination": "data/histories/NDX_TCVD.csv.gz",
+    "transformation": "Equity/cash shifted from $1m ledger to $100k initial capital; cumulative realized and events from verified price-only replay; original deployed capital retained.",
+    "source_sha256": "292f89f474b48bb2824e02ae02d3893db0d16defc65d9e75c46d2e61433f1555"
+  },
+  {
+    "source": "output\\Directional efficiency ER exit research\\curves\\NDX_55c349303ce5_Full.csv",
+    "destination": "data/histories/NDX_ER.csv.gz",
+    "transformation": "Equity/cash shifted from $1m ledger to $100k initial capital; cumulative realized and events from verified price-only replay; original deployed capital retained.",
+    "source_sha256": "e54155bcfc64b4e4d187befe2baeec3b693e2078154f3605a13507fa9d8f8aba"
+  },
+  {
+    "source": "output\\Selected canonical continuous history\\curves\\XOM_321df1af9f06f47b.csv.gz",
+    "destination": "data/histories/XOM_Cross.csv.gz",
+    "transformation": "Equity/cash shifted from $1m ledger to $100k initial capital; cumulative realized and events from verified price-only replay; original deployed capital retained.",
+    "source_sha256": "0dd4704f61935860bd9144281b3017a590d6953264bc03e4525a76cb9a5d3b31"
+  },
+  {
+    "source": "output\\Selected canonical continuous history\\curves\\XOM_b761b3206a542123.csv.gz",
+    "destination": "data/histories/XOM_Volume.csv.gz",
+    "transformation": "Equity/cash shifted from $1m ledger to $100k initial capital; cumulative realized and events from verified price-only replay; original deployed capital retained.",
+    "source_sha256": "aaff8e0c64d5dadc6a7f0f3750aa7ca3aebf8a0b6b7204badd89959fc87c85f2"
+  },
+  {
+    "source": "output\\Selected canonical continuous history\\curves\\XOM_5ab6e6921337765b.csv.gz",
+    "destination": "data/histories/XOM_TCVD.csv.gz",
+    "transformation": "Equity/cash shifted from $1m ledger to $100k initial capital; cumulative realized and events from verified price-only replay; original deployed capital retained.",
+    "source_sha256": "047246bbea06171f250a2936899721c770c44ca079d413bfb45d2ed11e83dcc9"
+  },
+  {
+    "source": "output/Simple Sharpe comparison/sharpe.csv",
+    "destination": "data/reference/sharpe.csv",
+    "source_sha256": "7589159d12fba1c01d04f2e4c3437619d7d29d58fe074bf2e1675b3a312042b3"
+  },
+  {
+    "source": "output/Simple Sharpe comparison/annual_returns.csv",
+    "destination": "data/reference/annual_returns.csv",
+    "source_sha256": "e42bb47c93de68be914552c92d2c7ac594fb5eadfb16af75149b22c6f234244e"
+  },
+  {
+    "source": "output/Simple Sharpe comparison/average_annual_returns.csv",
+    "destination": "data/reference/average_annual_returns.csv",
+    "source_sha256": "3ee74d789ba8e6df584076b1f985e30b753fc2a03dfd144d7f22d9c717befd5c"
+  },
+  {
+    "source": "output/Simple Sharpe comparison/drawdown.csv",
+    "destination": "data/reference/drawdown.csv",
+    "source_sha256": "f5eaa552b0bb5cd37434c92407a3b19cf422d0aec269fc7df50416c0d49cc08d"
+  },
+  {
+    "source": "output/Simple Sharpe comparison/cumulative_portfolio_drawdown.csv",
+    "destination": "data/reference/cumulative_portfolio_drawdown.csv",
+    "source_sha256": "c042f110f196b269a1f5d3fc670a3996100e391629b876dfcdb3809649e03df1"
+  },
+  {
+    "source": "output/Simple Sharpe comparison/condensed_drawdown_table.csv",
+    "destination": "data/reference/condensed_drawdown_table.csv",
+    "source_sha256": "5de20aa81bba71f602d55497dc05844b879f1b9ca8bcbfc77936e538e3e7962b"
+  },
+  {
+    "source": "output/Matched passive benchmark audit/canonical_selection_audit.csv",
+    "destination": "provenance/canonical_selection_audit.csv",
+    "source_sha256": "ea830abef81c3c90a80386a6929052f1adc135e4b288d9aceb7b4b493e5990a7"
+  },
+  {
+    "source": "output/Matched passive benchmark audit/canonical_vs_saved_alternatives_all_periods.csv",
+    "destination": "provenance/canonical_vs_saved_alternatives_all_periods.csv",
+    "source_sha256": "723f13aba0d2de3b86040b83d3e02513a4225e61e3b37cd54131f346ceff3d9a"
+  },
+  {
+    "source": "output/Matched passive benchmark audit/saved_candidate_inventory.csv",
+    "destination": "provenance/saved_candidate_inventory.csv",
+    "source_sha256": "1f04c3fd920c3618bf1c7c57bbae04d8ff2626e4486716e56ba0d27361a5c5a5"
+  },
+  {
+    "source": "output/Matched passive benchmark audit/selection_robust_rank.json",
+    "destination": "provenance/selection_robust_rank.json",
+    "source_sha256": "aee1e72af4c26a00161c83e26d3732f9d50e51f5652e21cfb5be2ccf36b2f24f"
+  },
+  {
+    "source": "output/pdf/Portfolio summary - Sharpe and average annual returns.pdf",
+    "destination": "reports/portfolio_summary.pdf",
+    "source_sha256": "062c7f9505678807c239cfd366ba40bde7e455d3c536211eaec6236192e33005"
+  },
+  {
+    "source": "tmp/pdfs/tcvd_search.py",
+    "source_sha256": "076f2fb75f73b917a0f215ab2f4e1bc6fd0479d5cd8e2b8f5ab035b8f5360e01",
+    "transformation": "Function/class bodies extracted; import/path adapters documented in portable source."
+  },
+  {
+    "source": "tmp/pdfs/daily_core.py",
+    "source_sha256": "fc83fd5cc7335df7c70675ef260c96894e7dce7822c216992e834a7dfbac59ff",
+    "transformation": "Function/class bodies extracted; import/path adapters documented in portable source."
+  },
+  {
+    "source": "tmp/pdfs/volume_sigma_common.py",
+    "source_sha256": "f258b3cd01b906899bf8ad21496d3b931e9c4e6a662fd1c80cac5a4471fd5345",
+    "transformation": "Function/class bodies extracted; import/path adapters documented in portable source."
+  },
+  {
+    "source": "output/Selected canonical continuous history/builders/engine.py",
+    "source_sha256": "aec4c51b5a9a1f357868f07818aafdf63902669329edc077260d5aaa3012d36b",
+    "transformation": "Function/class bodies extracted; import/path adapters documented in portable source."
+  },
+  {
+    "source": "output/Selected canonical continuous history/builders/msa_engine.py",
+    "source_sha256": "bb48ff5f044389c95e566ee7675a8a837e52c38d47bd5f8f0587c7ac41d86d92",
+    "transformation": "Function/class bodies extracted; import/path adapters documented in portable source."
+  },
+  {
+    "source": "output/Recent band Ribbon and Three MA research/builders/replay_engine.py",
+    "source_sha256": "4bd8897bcf0dca7d73a08a775bfd4fe5674393c1fb7590af4341c789a916d1ff",
+    "transformation": "Function/class bodies extracted; import/path adapters documented in portable source."
+  },
+  {
+    "source": "output/DC MSA canonical comparison/provenance/source_code/research_engine.py",
+    "source_sha256": "2897368af52ac30aef8fbf2a838aab5b5c7a8287aca020458fe472548d69c3cb",
+    "transformation": "Function/class bodies extracted; import/path adapters documented in portable source."
+  },
+  {
+    "source": "output/DC MSA canonical comparison/provenance/source_code/compare_dc_canonical.py",
+    "source_sha256": "98170e52d0a932765cc2539c68f2adfa356bd53ecc2413ea429d26307a3601e2",
+    "transformation": "Function/class bodies extracted; import/path adapters documented in portable source."
+  },
+  {
+    "source": "output/Directional efficiency ER exit research/builders/engine.py",
+    "source_sha256": "dbbc75ddba2d063999482e485a9ca29e2c202eebcf025567bfe7b1cc1a3bfc67",
+    "transformation": "Function/class bodies extracted; import/path adapters documented in portable source."
+  }
+]
