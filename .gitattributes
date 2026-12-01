@@ -1,0 +1,5 @@
+# Preserve exact delivery bytes so the SHA-256 manifest survives clone/checkout.
+* -text
+*.png binary
+*.pdf binary
+*.gz binary
